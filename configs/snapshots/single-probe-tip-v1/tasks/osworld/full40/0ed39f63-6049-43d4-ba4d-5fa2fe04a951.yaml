@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_0ed39f63-6049-43d4-ba4d-5fa2fe04a951
+instruction: "Please help me change all the places in this document that say \"text\" to \"test\"."
+osworld_task_path: OSWorld/evaluation_examples/examples/vs_code/0ed39f63-6049-43d4-ba4d-5fa2fe04a951.json
+parameters: {}
+success: osworld

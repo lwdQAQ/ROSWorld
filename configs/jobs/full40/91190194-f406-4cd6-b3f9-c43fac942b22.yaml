@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/multi_apps.yaml
+id: full40_91190194-f406-4cd6-b3f9-c43fac942b22
+task: tasks/osworld/full40/91190194-f406-4cd6-b3f9-c43fac942b22.yaml

@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/vlc.yaml
+id: full40_8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89
+task: tasks/osworld/full40/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89.yaml

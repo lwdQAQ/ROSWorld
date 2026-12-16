@@ -1,0 +1,1 @@
+"""Frozen benchmark configuration loader."""

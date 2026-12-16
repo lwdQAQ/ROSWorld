@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_a4d98375-215b-4a4d-aee9-3d4370fccc41
+instruction: "I want to have my computer automatically locked after I leaved. Can you help me?"
+osworld_task_path: OSWorld/evaluation_examples/examples/os/a4d98375-215b-4a4d-aee9-3d4370fccc41.json
+parameters: {}
+success: osworld

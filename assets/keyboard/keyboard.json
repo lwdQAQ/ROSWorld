@@ -1,0 +1,2259 @@
+{
+  "layout": "ANSI_US_104",
+  "key_count": 104,
+  "rigid_body_count": 105,
+  "prismatic_joint_count": 104,
+  "fixed_joint_count": 1,
+  "parameters": {
+    "pitch_mm": 19.05,
+    "cap_gap_mm": 1.05,
+    "border_mm": 7.0,
+    "base_height_mm": 12.0,
+    "cap_bottom_at_rest_mm": 17.0,
+    "base_mass_kg": 0.8,
+    "travel_m": 0.004,
+    "stiffness_N_m": 225.0,
+    "damping_ratio": 0.8,
+    "max_return_force_N": 2.0,
+    "contact_offset_m": 0.00015
+  },
+  "base_dimensions_mm": [
+    452.15000000000003,
+    137.825,
+    12.0
+  ],
+  "font": "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+  "units": {
+    "usd": "m",
+    "cad": "mm",
+    "mass": "kg"
+  },
+  "root_prim": "/Keyboard",
+  "mount": "fixed_to_world_at_origin",
+  "physics_validation": "not_simulated",
+  "parameter_source": "uncalibrated_prototype",
+  "simplifications": [
+    "one_vertical_dof_per_key",
+    "no_stabilizer_linkages",
+    "engine_cooked_convex_decomposition"
+  ],
+  "keys": [
+    {
+      "key_id": "Grave",
+      "legends": [
+        "~",
+        "`"
+      ],
+      "x_u": 0.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.20955000000000001,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Grave",
+      "joint_path": "/Keyboard/Joints/Joint_Grave",
+      "texture": "textures/key_Grave.png"
+    },
+    {
+      "key_id": "Digit1",
+      "legends": [
+        "!",
+        "1"
+      ],
+      "x_u": 1.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.1905,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit1",
+      "joint_path": "/Keyboard/Joints/Joint_Digit1",
+      "texture": "textures/key_Digit1.png"
+    },
+    {
+      "key_id": "Digit2",
+      "legends": [
+        "@",
+        "2"
+      ],
+      "x_u": 2.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.17145000000000002,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit2",
+      "joint_path": "/Keyboard/Joints/Joint_Digit2",
+      "texture": "textures/key_Digit2.png"
+    },
+    {
+      "key_id": "Digit3",
+      "legends": [
+        "#",
+        "3"
+      ],
+      "x_u": 3.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.1524,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit3",
+      "joint_path": "/Keyboard/Joints/Joint_Digit3",
+      "texture": "textures/key_Digit3.png"
+    },
+    {
+      "key_id": "Digit4",
+      "legends": [
+        "$",
+        "4"
+      ],
+      "x_u": 4.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.13335,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit4",
+      "joint_path": "/Keyboard/Joints/Joint_Digit4",
+      "texture": "textures/key_Digit4.png"
+    },
+    {
+      "key_id": "Digit5",
+      "legends": [
+        "%",
+        "5"
+      ],
+      "x_u": 5.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.11430000000000001,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit5",
+      "joint_path": "/Keyboard/Joints/Joint_Digit5",
+      "texture": "textures/key_Digit5.png"
+    },
+    {
+      "key_id": "Digit6",
+      "legends": [
+        "^",
+        "6"
+      ],
+      "x_u": 6.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.09525,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit6",
+      "joint_path": "/Keyboard/Joints/Joint_Digit6",
+      "texture": "textures/key_Digit6.png"
+    },
+    {
+      "key_id": "Digit7",
+      "legends": [
+        "&",
+        "7"
+      ],
+      "x_u": 7.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0762,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit7",
+      "joint_path": "/Keyboard/Joints/Joint_Digit7",
+      "texture": "textures/key_Digit7.png"
+    },
+    {
+      "key_id": "Digit8",
+      "legends": [
+        "*",
+        "8"
+      ],
+      "x_u": 8.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.057150000000000006,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit8",
+      "joint_path": "/Keyboard/Joints/Joint_Digit8",
+      "texture": "textures/key_Digit8.png"
+    },
+    {
+      "key_id": "Digit9",
+      "legends": [
+        "(",
+        "9"
+      ],
+      "x_u": 9.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0381,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit9",
+      "joint_path": "/Keyboard/Joints/Joint_Digit9",
+      "texture": "textures/key_Digit9.png"
+    },
+    {
+      "key_id": "Digit0",
+      "legends": [
+        ")",
+        "0"
+      ],
+      "x_u": 10.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.01905,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Digit0",
+      "joint_path": "/Keyboard/Joints/Joint_Digit0",
+      "texture": "textures/key_Digit0.png"
+    },
+    {
+      "key_id": "Minus",
+      "legends": [
+        "_",
+        "-"
+      ],
+      "x_u": 11.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        0.0,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Minus",
+      "joint_path": "/Keyboard/Joints/Joint_Minus",
+      "texture": "textures/key_Minus.png"
+    },
+    {
+      "key_id": "Equal",
+      "legends": [
+        "+",
+        "="
+      ],
+      "x_u": 12.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        0.01905,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Equal",
+      "joint_path": "/Keyboard/Joints/Joint_Equal",
+      "texture": "textures/key_Equal.png"
+    },
+    {
+      "key_id": "Backspace",
+      "legends": [
+        "Backspace"
+      ],
+      "x_u": 14.0,
+      "y_u": 4.5,
+      "width_u": 2,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        0.047625,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.0020468570797348264,
+      "damping_N_s_m": 1.0858129111072772,
+      "body_path": "/Keyboard/Keys/Key_Backspace",
+      "joint_path": "/Keyboard/Joints/Joint_Backspace",
+      "texture": "textures/key_Backspace.png"
+    },
+    {
+      "key_id": "Tab",
+      "legends": [
+        "Tab"
+      ],
+      "x_u": 0.75,
+      "y_u": 3.5,
+      "width_u": 1.5,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        -0.2047875,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.0015777098896938317,
+      "damping_N_s_m": 0.9532895134551975,
+      "body_path": "/Keyboard/Keys/Key_Tab",
+      "joint_path": "/Keyboard/Joints/Joint_Tab",
+      "texture": "textures/key_Tab.png"
+    },
+    {
+      "key_id": "Q",
+      "legends": [
+        "Q"
+      ],
+      "x_u": 2.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.180975,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Q",
+      "joint_path": "/Keyboard/Joints/Joint_Q",
+      "texture": "textures/key_Q.png"
+    },
+    {
+      "key_id": "W",
+      "legends": [
+        "W"
+      ],
+      "x_u": 3.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.161925,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_W",
+      "joint_path": "/Keyboard/Joints/Joint_W",
+      "texture": "textures/key_W.png"
+    },
+    {
+      "key_id": "E",
+      "legends": [
+        "E"
+      ],
+      "x_u": 4.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.142875,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_E",
+      "joint_path": "/Keyboard/Joints/Joint_E",
+      "texture": "textures/key_E.png"
+    },
+    {
+      "key_id": "R",
+      "legends": [
+        "R"
+      ],
+      "x_u": 5.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.123825,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_R",
+      "joint_path": "/Keyboard/Joints/Joint_R",
+      "texture": "textures/key_R.png"
+    },
+    {
+      "key_id": "T",
+      "legends": [
+        "T"
+      ],
+      "x_u": 6.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.10477500000000001,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_T",
+      "joint_path": "/Keyboard/Joints/Joint_T",
+      "texture": "textures/key_T.png"
+    },
+    {
+      "key_id": "Y",
+      "legends": [
+        "Y"
+      ],
+      "x_u": 7.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.08572500000000001,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Y",
+      "joint_path": "/Keyboard/Joints/Joint_Y",
+      "texture": "textures/key_Y.png"
+    },
+    {
+      "key_id": "U",
+      "legends": [
+        "U"
+      ],
+      "x_u": 8.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.066675,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_U",
+      "joint_path": "/Keyboard/Joints/Joint_U",
+      "texture": "textures/key_U.png"
+    },
+    {
+      "key_id": "I",
+      "legends": [
+        "I"
+      ],
+      "x_u": 9.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.047625,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_I",
+      "joint_path": "/Keyboard/Joints/Joint_I",
+      "texture": "textures/key_I.png"
+    },
+    {
+      "key_id": "O",
+      "legends": [
+        "O"
+      ],
+      "x_u": 10.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.028575000000000003,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_O",
+      "joint_path": "/Keyboard/Joints/Joint_O",
+      "texture": "textures/key_O.png"
+    },
+    {
+      "key_id": "P",
+      "legends": [
+        "P"
+      ],
+      "x_u": 11.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.009525,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_P",
+      "joint_path": "/Keyboard/Joints/Joint_P",
+      "texture": "textures/key_P.png"
+    },
+    {
+      "key_id": "BracketLeft",
+      "legends": [
+        "{",
+        "["
+      ],
+      "x_u": 12.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        0.009525,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_BracketLeft",
+      "joint_path": "/Keyboard/Joints/Joint_BracketLeft",
+      "texture": "textures/key_BracketLeft.png"
+    },
+    {
+      "key_id": "BracketRight",
+      "legends": [
+        "}",
+        "]"
+      ],
+      "x_u": 13.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        0.028575000000000003,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_BracketRight",
+      "joint_path": "/Keyboard/Joints/Joint_BracketRight",
+      "texture": "textures/key_BracketRight.png"
+    },
+    {
+      "key_id": "Backslash",
+      "legends": [
+        "|",
+        "\\"
+      ],
+      "x_u": 14.25,
+      "y_u": 3.5,
+      "width_u": 1.5,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        0.052387500000000004,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.0015777098896938317,
+      "damping_N_s_m": 0.9532895134551975,
+      "body_path": "/Keyboard/Keys/Key_Backslash",
+      "joint_path": "/Keyboard/Joints/Joint_Backslash",
+      "texture": "textures/key_Backslash.png"
+    },
+    {
+      "key_id": "CapsLock",
+      "legends": [
+        "Caps Lock"
+      ],
+      "x_u": 0.875,
+      "y_u": 2.5,
+      "width_u": 1.75,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        -0.20240625,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.0018124376413402468,
+      "damping_N_s_m": 1.0217456050367832,
+      "body_path": "/Keyboard/Keys/Key_CapsLock",
+      "joint_path": "/Keyboard/Joints/Joint_CapsLock",
+      "texture": "textures/key_CapsLock.png"
+    },
+    {
+      "key_id": "A",
+      "legends": [
+        "A"
+      ],
+      "x_u": 2.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.17621250000000002,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_A",
+      "joint_path": "/Keyboard/Joints/Joint_A",
+      "texture": "textures/key_A.png"
+    },
+    {
+      "key_id": "S",
+      "legends": [
+        "S"
+      ],
+      "x_u": 3.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.1571625,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_S",
+      "joint_path": "/Keyboard/Joints/Joint_S",
+      "texture": "textures/key_S.png"
+    },
+    {
+      "key_id": "D",
+      "legends": [
+        "D"
+      ],
+      "x_u": 4.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.13811250000000003,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_D",
+      "joint_path": "/Keyboard/Joints/Joint_D",
+      "texture": "textures/key_D.png"
+    },
+    {
+      "key_id": "F",
+      "legends": [
+        "F"
+      ],
+      "x_u": 5.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.1190625,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F",
+      "joint_path": "/Keyboard/Joints/Joint_F",
+      "texture": "textures/key_F.png"
+    },
+    {
+      "key_id": "G",
+      "legends": [
+        "G"
+      ],
+      "x_u": 6.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.1000125,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_G",
+      "joint_path": "/Keyboard/Joints/Joint_G",
+      "texture": "textures/key_G.png"
+    },
+    {
+      "key_id": "H",
+      "legends": [
+        "H"
+      ],
+      "x_u": 7.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0809625,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_H",
+      "joint_path": "/Keyboard/Joints/Joint_H",
+      "texture": "textures/key_H.png"
+    },
+    {
+      "key_id": "J",
+      "legends": [
+        "J"
+      ],
+      "x_u": 8.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0619125,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_J",
+      "joint_path": "/Keyboard/Joints/Joint_J",
+      "texture": "textures/key_J.png"
+    },
+    {
+      "key_id": "K",
+      "legends": [
+        "K"
+      ],
+      "x_u": 9.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.042862500000000005,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_K",
+      "joint_path": "/Keyboard/Joints/Joint_K",
+      "texture": "textures/key_K.png"
+    },
+    {
+      "key_id": "L",
+      "legends": [
+        "L"
+      ],
+      "x_u": 10.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0238125,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_L",
+      "joint_path": "/Keyboard/Joints/Joint_L",
+      "texture": "textures/key_L.png"
+    },
+    {
+      "key_id": "Semicolon",
+      "legends": [
+        ":",
+        ";"
+      ],
+      "x_u": 11.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0047625,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Semicolon",
+      "joint_path": "/Keyboard/Joints/Joint_Semicolon",
+      "texture": "textures/key_Semicolon.png"
+    },
+    {
+      "key_id": "Quote",
+      "legends": [
+        "\"",
+        "'"
+      ],
+      "x_u": 12.25,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        0.014287500000000002,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Quote",
+      "joint_path": "/Keyboard/Joints/Joint_Quote",
+      "texture": "textures/key_Quote.png"
+    },
+    {
+      "key_id": "Enter",
+      "legends": [
+        "Enter"
+      ],
+      "x_u": 13.875,
+      "y_u": 2.5,
+      "width_u": 2.25,
+      "depth_u": 1.0,
+      "group": "accent",
+      "position_m": [
+        0.04524375,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.002280888068011603,
+      "damping_N_s_m": 1.146207453812216,
+      "body_path": "/Keyboard/Keys/Key_Enter",
+      "joint_path": "/Keyboard/Joints/Joint_Enter",
+      "texture": "textures/key_Enter.png"
+    },
+    {
+      "key_id": "ShiftLeft",
+      "legends": [
+        "Shift"
+      ],
+      "x_u": 1.125,
+      "y_u": 1.5,
+      "width_u": 2.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        -0.19764375,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.002280888068011603,
+      "damping_N_s_m": 1.146207453812216,
+      "body_path": "/Keyboard/Keys/Key_ShiftLeft",
+      "joint_path": "/Keyboard/Joints/Joint_ShiftLeft",
+      "texture": "textures/key_ShiftLeft.png"
+    },
+    {
+      "key_id": "Z",
+      "legends": [
+        "Z"
+      ],
+      "x_u": 2.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.16668750000000002,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Z",
+      "joint_path": "/Keyboard/Joints/Joint_Z",
+      "texture": "textures/key_Z.png"
+    },
+    {
+      "key_id": "X",
+      "legends": [
+        "X"
+      ],
+      "x_u": 3.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.14763750000000003,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_X",
+      "joint_path": "/Keyboard/Joints/Joint_X",
+      "texture": "textures/key_X.png"
+    },
+    {
+      "key_id": "C",
+      "legends": [
+        "C"
+      ],
+      "x_u": 4.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.12858750000000002,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_C",
+      "joint_path": "/Keyboard/Joints/Joint_C",
+      "texture": "textures/key_C.png"
+    },
+    {
+      "key_id": "V",
+      "legends": [
+        "V"
+      ],
+      "x_u": 5.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.10953750000000001,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_V",
+      "joint_path": "/Keyboard/Joints/Joint_V",
+      "texture": "textures/key_V.png"
+    },
+    {
+      "key_id": "B",
+      "legends": [
+        "B"
+      ],
+      "x_u": 6.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0904875,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_B",
+      "joint_path": "/Keyboard/Joints/Joint_B",
+      "texture": "textures/key_B.png"
+    },
+    {
+      "key_id": "N",
+      "legends": [
+        "N"
+      ],
+      "x_u": 7.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0714375,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_N",
+      "joint_path": "/Keyboard/Joints/Joint_N",
+      "texture": "textures/key_N.png"
+    },
+    {
+      "key_id": "M",
+      "legends": [
+        "M"
+      ],
+      "x_u": 8.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.052387500000000004,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_M",
+      "joint_path": "/Keyboard/Joints/Joint_M",
+      "texture": "textures/key_M.png"
+    },
+    {
+      "key_id": "Comma",
+      "legends": [
+        "<",
+        ","
+      ],
+      "x_u": 9.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.0333375,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Comma",
+      "joint_path": "/Keyboard/Joints/Joint_Comma",
+      "texture": "textures/key_Comma.png"
+    },
+    {
+      "key_id": "Period",
+      "legends": [
+        ">",
+        "."
+      ],
+      "x_u": 10.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.014287500000000002,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Period",
+      "joint_path": "/Keyboard/Joints/Joint_Period",
+      "texture": "textures/key_Period.png"
+    },
+    {
+      "key_id": "Slash",
+      "legends": [
+        "?",
+        "/"
+      ],
+      "x_u": 11.75,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        0.0047625,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Slash",
+      "joint_path": "/Keyboard/Joints/Joint_Slash",
+      "texture": "textures/key_Slash.png"
+    },
+    {
+      "key_id": "ShiftRight",
+      "legends": [
+        "Shift"
+      ],
+      "x_u": 13.625,
+      "y_u": 1.5,
+      "width_u": 2.75,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        0.04048125,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.0027474170156057813,
+      "damping_N_s_m": 1.257979411989294,
+      "body_path": "/Keyboard/Keys/Key_ShiftRight",
+      "joint_path": "/Keyboard/Joints/Joint_ShiftRight",
+      "texture": "textures/key_ShiftRight.png"
+    },
+    {
+      "key_id": "ControlLeft",
+      "legends": [
+        "Ctrl"
+      ],
+      "x_u": 0.625,
+      "y_u": 0.5,
+      "width_u": 1.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        -0.20716875,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0013424104632085699,
+      "damping_N_s_m": 0.8793340814549021,
+      "body_path": "/Keyboard/Keys/Key_ControlLeft",
+      "joint_path": "/Keyboard/Joints/Joint_ControlLeft",
+      "texture": "textures/key_ControlLeft.png"
+    },
+    {
+      "key_id": "MetaLeft",
+      "legends": [
+        "Win"
+      ],
+      "x_u": 1.875,
+      "y_u": 0.5,
+      "width_u": 1.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        -0.18335625000000003,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0013424104632085699,
+      "damping_N_s_m": 0.8793340814549021,
+      "body_path": "/Keyboard/Keys/Key_MetaLeft",
+      "joint_path": "/Keyboard/Joints/Joint_MetaLeft",
+      "texture": "textures/key_MetaLeft.png"
+    },
+    {
+      "key_id": "AltLeft",
+      "legends": [
+        "Alt"
+      ],
+      "x_u": 3.125,
+      "y_u": 0.5,
+      "width_u": 1.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        -0.15954375,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0013424104632085699,
+      "damping_N_s_m": 0.8793340814549021,
+      "body_path": "/Keyboard/Keys/Key_AltLeft",
+      "joint_path": "/Keyboard/Joints/Joint_AltLeft",
+      "texture": "textures/key_AltLeft.png"
+    },
+    {
+      "key_id": "Space",
+      "legends": [],
+      "x_u": 6.875,
+      "y_u": 0.5,
+      "width_u": 6.25,
+      "depth_u": 1.0,
+      "group": "alpha",
+      "position_m": [
+        -0.08810625000000001,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.006022864559245953,
+      "damping_N_s_m": 1.8625708002987886,
+      "body_path": "/Keyboard/Keys/Key_Space",
+      "joint_path": "/Keyboard/Joints/Joint_Space",
+      "texture": "textures/key_Space.png"
+    },
+    {
+      "key_id": "AltRight",
+      "legends": [
+        "Alt"
+      ],
+      "x_u": 10.625,
+      "y_u": 0.5,
+      "width_u": 1.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        -0.01666875,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0013424104632085699,
+      "damping_N_s_m": 0.8793340814549021,
+      "body_path": "/Keyboard/Keys/Key_AltRight",
+      "joint_path": "/Keyboard/Joints/Joint_AltRight",
+      "texture": "textures/key_AltRight.png"
+    },
+    {
+      "key_id": "MetaRight",
+      "legends": [
+        "Win"
+      ],
+      "x_u": 11.875,
+      "y_u": 0.5,
+      "width_u": 1.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        0.007143750000000001,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0013424104632085699,
+      "damping_N_s_m": 0.8793340814549021,
+      "body_path": "/Keyboard/Keys/Key_MetaRight",
+      "joint_path": "/Keyboard/Joints/Joint_MetaRight",
+      "texture": "textures/key_MetaRight.png"
+    },
+    {
+      "key_id": "Menu",
+      "legends": [
+        "Menu"
+      ],
+      "x_u": 13.125,
+      "y_u": 0.5,
+      "width_u": 1.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        0.03095625,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0013424104632085699,
+      "damping_N_s_m": 0.8793340814549021,
+      "body_path": "/Keyboard/Keys/Key_Menu",
+      "joint_path": "/Keyboard/Joints/Joint_Menu",
+      "texture": "textures/key_Menu.png"
+    },
+    {
+      "key_id": "ControlRight",
+      "legends": [
+        "Ctrl"
+      ],
+      "x_u": 14.375,
+      "y_u": 0.5,
+      "width_u": 1.25,
+      "depth_u": 1.0,
+      "group": "modifier",
+      "position_m": [
+        0.054768750000000005,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0013424104632085699,
+      "damping_N_s_m": 0.8793340814549021,
+      "body_path": "/Keyboard/Keys/Key_ControlRight",
+      "joint_path": "/Keyboard/Joints/Joint_ControlRight",
+      "texture": "textures/key_ControlRight.png"
+    },
+    {
+      "key_id": "Escape",
+      "legends": [
+        "Esc"
+      ],
+      "x_u": 0.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "accent",
+      "position_m": [
+        -0.20955000000000001,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Escape",
+      "joint_path": "/Keyboard/Joints/Joint_Escape",
+      "texture": "textures/key_Escape.png"
+    },
+    {
+      "key_id": "F1",
+      "legends": [
+        "F1"
+      ],
+      "x_u": 2.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.17145000000000002,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F1",
+      "joint_path": "/Keyboard/Joints/Joint_F1",
+      "texture": "textures/key_F1.png"
+    },
+    {
+      "key_id": "F2",
+      "legends": [
+        "F2"
+      ],
+      "x_u": 3.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.1524,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F2",
+      "joint_path": "/Keyboard/Joints/Joint_F2",
+      "texture": "textures/key_F2.png"
+    },
+    {
+      "key_id": "F3",
+      "legends": [
+        "F3"
+      ],
+      "x_u": 4.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.13335,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F3",
+      "joint_path": "/Keyboard/Joints/Joint_F3",
+      "texture": "textures/key_F3.png"
+    },
+    {
+      "key_id": "F4",
+      "legends": [
+        "F4"
+      ],
+      "x_u": 5.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.11430000000000001,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F4",
+      "joint_path": "/Keyboard/Joints/Joint_F4",
+      "texture": "textures/key_F4.png"
+    },
+    {
+      "key_id": "F5",
+      "legends": [
+        "F5"
+      ],
+      "x_u": 7.0,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.08572500000000001,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F5",
+      "joint_path": "/Keyboard/Joints/Joint_F5",
+      "texture": "textures/key_F5.png"
+    },
+    {
+      "key_id": "F6",
+      "legends": [
+        "F6"
+      ],
+      "x_u": 8.0,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.066675,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F6",
+      "joint_path": "/Keyboard/Joints/Joint_F6",
+      "texture": "textures/key_F6.png"
+    },
+    {
+      "key_id": "F7",
+      "legends": [
+        "F7"
+      ],
+      "x_u": 9.0,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.047625,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F7",
+      "joint_path": "/Keyboard/Joints/Joint_F7",
+      "texture": "textures/key_F7.png"
+    },
+    {
+      "key_id": "F8",
+      "legends": [
+        "F8"
+      ],
+      "x_u": 10.0,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        -0.028575000000000003,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F8",
+      "joint_path": "/Keyboard/Joints/Joint_F8",
+      "texture": "textures/key_F8.png"
+    },
+    {
+      "key_id": "F9",
+      "legends": [
+        "F9"
+      ],
+      "x_u": 11.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        0.0,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F9",
+      "joint_path": "/Keyboard/Joints/Joint_F9",
+      "texture": "textures/key_F9.png"
+    },
+    {
+      "key_id": "F10",
+      "legends": [
+        "F10"
+      ],
+      "x_u": 12.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        0.01905,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F10",
+      "joint_path": "/Keyboard/Joints/Joint_F10",
+      "texture": "textures/key_F10.png"
+    },
+    {
+      "key_id": "F11",
+      "legends": [
+        "F11"
+      ],
+      "x_u": 13.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        0.0381,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F11",
+      "joint_path": "/Keyboard/Joints/Joint_F11",
+      "texture": "textures/key_F11.png"
+    },
+    {
+      "key_id": "F12",
+      "legends": [
+        "F12"
+      ],
+      "x_u": 14.5,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        0.057150000000000006,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_F12",
+      "joint_path": "/Keyboard/Joints/Joint_F12",
+      "texture": "textures/key_F12.png"
+    },
+    {
+      "key_id": "PrintScreen",
+      "legends": [
+        "Print",
+        "Screen"
+      ],
+      "x_u": 16.0,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        0.08572500000000001,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_PrintScreen",
+      "joint_path": "/Keyboard/Joints/Joint_PrintScreen",
+      "texture": "textures/key_PrintScreen.png"
+    },
+    {
+      "key_id": "ScrollLock",
+      "legends": [
+        "Scroll",
+        "Lock"
+      ],
+      "x_u": 17.0,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        0.10477500000000001,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_ScrollLock",
+      "joint_path": "/Keyboard/Joints/Joint_ScrollLock",
+      "texture": "textures/key_ScrollLock.png"
+    },
+    {
+      "key_id": "Pause",
+      "legends": [
+        "Pause",
+        "Break"
+      ],
+      "x_u": 18.0,
+      "y_u": 6.0,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "function",
+      "position_m": [
+        0.123825,
+        0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Pause",
+      "joint_path": "/Keyboard/Joints/Joint_Pause",
+      "texture": "textures/key_Pause.png"
+    },
+    {
+      "key_id": "Insert",
+      "legends": [
+        "Insert"
+      ],
+      "x_u": 16.0,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.08572500000000001,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Insert",
+      "joint_path": "/Keyboard/Joints/Joint_Insert",
+      "texture": "textures/key_Insert.png"
+    },
+    {
+      "key_id": "Home",
+      "legends": [
+        "Home"
+      ],
+      "x_u": 17.0,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.10477500000000001,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Home",
+      "joint_path": "/Keyboard/Joints/Joint_Home",
+      "texture": "textures/key_Home.png"
+    },
+    {
+      "key_id": "PageUp",
+      "legends": [
+        "PgUp"
+      ],
+      "x_u": 18.0,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.123825,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_PageUp",
+      "joint_path": "/Keyboard/Joints/Joint_PageUp",
+      "texture": "textures/key_PageUp.png"
+    },
+    {
+      "key_id": "Delete",
+      "legends": [
+        "Delete"
+      ],
+      "x_u": 16.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.08572500000000001,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Delete",
+      "joint_path": "/Keyboard/Joints/Joint_Delete",
+      "texture": "textures/key_Delete.png"
+    },
+    {
+      "key_id": "End",
+      "legends": [
+        "End"
+      ],
+      "x_u": 17.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.10477500000000001,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_End",
+      "joint_path": "/Keyboard/Joints/Joint_End",
+      "texture": "textures/key_End.png"
+    },
+    {
+      "key_id": "PageDown",
+      "legends": [
+        "PgDn"
+      ],
+      "x_u": 18.0,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.123825,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_PageDown",
+      "joint_path": "/Keyboard/Joints/Joint_PageDown",
+      "texture": "textures/key_PageDown.png"
+    },
+    {
+      "key_id": "ArrowUp",
+      "legends": [
+        "↑"
+      ],
+      "x_u": 17.0,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.10477500000000001,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_ArrowUp",
+      "joint_path": "/Keyboard/Joints/Joint_ArrowUp",
+      "texture": "textures/key_ArrowUp.png"
+    },
+    {
+      "key_id": "ArrowLeft",
+      "legends": [
+        "←"
+      ],
+      "x_u": 16.0,
+      "y_u": 0.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.08572500000000001,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_ArrowLeft",
+      "joint_path": "/Keyboard/Joints/Joint_ArrowLeft",
+      "texture": "textures/key_ArrowLeft.png"
+    },
+    {
+      "key_id": "ArrowDown",
+      "legends": [
+        "↓"
+      ],
+      "x_u": 17.0,
+      "y_u": 0.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.10477500000000001,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_ArrowDown",
+      "joint_path": "/Keyboard/Joints/Joint_ArrowDown",
+      "texture": "textures/key_ArrowDown.png"
+    },
+    {
+      "key_id": "ArrowRight",
+      "legends": [
+        "→"
+      ],
+      "x_u": 18.0,
+      "y_u": 0.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "navigation",
+      "position_m": [
+        0.123825,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_ArrowRight",
+      "joint_path": "/Keyboard/Joints/Joint_ArrowRight",
+      "texture": "textures/key_ArrowRight.png"
+    },
+    {
+      "key_id": "NumLock",
+      "legends": [
+        "Num",
+        "Lock"
+      ],
+      "x_u": 19.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1524,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_NumLock",
+      "joint_path": "/Keyboard/Joints/Joint_NumLock",
+      "texture": "textures/key_NumLock.png"
+    },
+    {
+      "key_id": "NumpadDivide",
+      "legends": [
+        "/"
+      ],
+      "x_u": 20.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.17145000000000002,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_NumpadDivide",
+      "joint_path": "/Keyboard/Joints/Joint_NumpadDivide",
+      "texture": "textures/key_NumpadDivide.png"
+    },
+    {
+      "key_id": "NumpadMultiply",
+      "legends": [
+        "*"
+      ],
+      "x_u": 21.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1905,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_NumpadMultiply",
+      "joint_path": "/Keyboard/Joints/Joint_NumpadMultiply",
+      "texture": "textures/key_NumpadMultiply.png"
+    },
+    {
+      "key_id": "NumpadSubtract",
+      "legends": [
+        "-"
+      ],
+      "x_u": 22.5,
+      "y_u": 4.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.20955000000000001,
+        0.0238125,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_NumpadSubtract",
+      "joint_path": "/Keyboard/Joints/Joint_NumpadSubtract",
+      "texture": "textures/key_NumpadSubtract.png"
+    },
+    {
+      "key_id": "Numpad7",
+      "legends": [
+        "7",
+        "Home"
+      ],
+      "x_u": 19.5,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1524,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad7",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad7",
+      "texture": "textures/key_Numpad7.png"
+    },
+    {
+      "key_id": "Numpad8",
+      "legends": [
+        "8",
+        "↑"
+      ],
+      "x_u": 20.5,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.17145000000000002,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad8",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad8",
+      "texture": "textures/key_Numpad8.png"
+    },
+    {
+      "key_id": "Numpad9",
+      "legends": [
+        "9",
+        "PgUp"
+      ],
+      "x_u": 21.5,
+      "y_u": 3.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1905,
+        0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad9",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad9",
+      "texture": "textures/key_Numpad9.png"
+    },
+    {
+      "key_id": "Numpad4",
+      "legends": [
+        "4",
+        "←"
+      ],
+      "x_u": 19.5,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1524,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad4",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad4",
+      "texture": "textures/key_Numpad4.png"
+    },
+    {
+      "key_id": "Numpad5",
+      "legends": [
+        "5"
+      ],
+      "x_u": 20.5,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.17145000000000002,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad5",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad5",
+      "texture": "textures/key_Numpad5.png"
+    },
+    {
+      "key_id": "Numpad6",
+      "legends": [
+        "6",
+        "→"
+      ],
+      "x_u": 21.5,
+      "y_u": 2.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1905,
+        -0.014287500000000002,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad6",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad6",
+      "texture": "textures/key_Numpad6.png"
+    },
+    {
+      "key_id": "Numpad1",
+      "legends": [
+        "1",
+        "End"
+      ],
+      "x_u": 19.5,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1524,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad1",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad1",
+      "texture": "textures/key_Numpad1.png"
+    },
+    {
+      "key_id": "Numpad2",
+      "legends": [
+        "2",
+        "↓"
+      ],
+      "x_u": 20.5,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.17145000000000002,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad2",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad2",
+      "texture": "textures/key_Numpad2.png"
+    },
+    {
+      "key_id": "Numpad3",
+      "legends": [
+        "3",
+        "PgDn"
+      ],
+      "x_u": 21.5,
+      "y_u": 1.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1905,
+        -0.0333375,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_Numpad3",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad3",
+      "texture": "textures/key_Numpad3.png"
+    },
+    {
+      "key_id": "NumpadAdd",
+      "legends": [
+        "+"
+      ],
+      "x_u": 22.5,
+      "y_u": 3.0,
+      "width_u": 1.0,
+      "depth_u": 2.0,
+      "group": "numpad",
+      "position_m": [
+        0.20955000000000001,
+        -0.0047625,
+        0.017
+      ],
+      "mass_kg": 0.0020468482179061744,
+      "damping_N_s_m": 1.0858105606015982,
+      "body_path": "/Keyboard/Keys/Key_NumpadAdd",
+      "joint_path": "/Keyboard/Joints/Joint_NumpadAdd",
+      "texture": "textures/key_NumpadAdd.png"
+    },
+    {
+      "key_id": "NumpadEnter",
+      "legends": [
+        "Enter"
+      ],
+      "x_u": 22.5,
+      "y_u": 1.0,
+      "width_u": 1.0,
+      "depth_u": 2.0,
+      "group": "accent",
+      "position_m": [
+        0.20955000000000001,
+        -0.042862500000000005,
+        0.017
+      ],
+      "mass_kg": 0.0020468482179061744,
+      "damping_N_s_m": 1.0858105606015982,
+      "body_path": "/Keyboard/Keys/Key_NumpadEnter",
+      "joint_path": "/Keyboard/Joints/Joint_NumpadEnter",
+      "texture": "textures/key_NumpadEnter.png"
+    },
+    {
+      "key_id": "Numpad0",
+      "legends": [
+        "0",
+        "Ins"
+      ],
+      "x_u": 20.0,
+      "y_u": 0.5,
+      "width_u": 2.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.161925,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.0020468570797348264,
+      "damping_N_s_m": 1.0858129111072772,
+      "body_path": "/Keyboard/Keys/Key_Numpad0",
+      "joint_path": "/Keyboard/Joints/Joint_Numpad0",
+      "texture": "textures/key_Numpad0.png"
+    },
+    {
+      "key_id": "NumpadDecimal",
+      "legends": [
+        ".",
+        "Del"
+      ],
+      "x_u": 21.5,
+      "y_u": 0.5,
+      "width_u": 1.0,
+      "depth_u": 1.0,
+      "group": "numpad",
+      "position_m": [
+        0.1905,
+        -0.052387500000000004,
+        0.017
+      ],
+      "mass_kg": 0.001105808052103372,
+      "damping_N_s_m": 0.798088615387754,
+      "body_path": "/Keyboard/Keys/Key_NumpadDecimal",
+      "joint_path": "/Keyboard/Joints/Joint_NumpadDecimal",
+      "texture": "textures/key_NumpadDecimal.png"
+    }
+  ]
+}

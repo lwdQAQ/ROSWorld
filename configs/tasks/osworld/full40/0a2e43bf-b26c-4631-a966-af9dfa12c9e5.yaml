@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_0a2e43bf-b26c-4631-a966-af9dfa12c9e5
+instruction: "Work out the monthly total sales in a new row called \"Total\" and then create a line chart to show the results (x-axis be Months)."
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_calc/0a2e43bf-b26c-4631-a966-af9dfa12c9e5.json
+parameters: {}
+success: osworld

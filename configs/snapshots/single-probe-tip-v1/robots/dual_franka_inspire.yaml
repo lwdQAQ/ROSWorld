@@ -1,0 +1,6 @@
+schema_version: 1
+id: dual_franka_inspire
+backend: dual_franka
+arms:
+  left: robots/franka_inspire_left.yaml
+  right: robots/franka_inspire.yaml

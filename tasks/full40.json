@@ -1,0 +1,62 @@
+{
+  "chrome": [
+    "030eeff7-b492-4218-b312-701ec99ee0cc",
+    "2ad9387a-65d8-4e33-ad5b-7580065a27ca",
+    "2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3",
+    "44ee5668-ecd5-4366-a6ce-c1c9b8d4e938"
+  ],
+  "gimp": [
+    "2a729ded-3296-423d-aec4-7dd55ed5fbb3",
+    "734d6579-c07d-47a8-9ae2-13339795476b",
+    "7b7617bd-57cc-468e-9c91-40c4ec2bcb3d",
+    "d16c99dc-2a1e-46f2-b350-d97c86c85c15"
+  ],
+  "libreoffice_calc": [
+    "0a2e43bf-b26c-4631-a966-af9dfa12c9e5",
+    "1954cced-e748-45c4-9c26-9855b97fbc5e",
+    "1e8df695-bd1b-45b3-b557-e7d599cf7597",
+    "ecb0df7a-4e8d-4a03-b162-053391d3afaf"
+  ],
+  "libreoffice_impress": [
+    "2b94c692-6abb-48ae-ab0b-b3e8a19cb340",
+    "39be0d19-634d-4475-8768-09c130f5425d",
+    "5c1a6c3d-c1b3-47cb-9b01-8d1b7544ffa1",
+    "73c99fb9-f828-43ce-b87a-01dc07faa224"
+  ],
+  "libreoffice_writer": [
+    "0810415c-bde4-4443-9047-d5f70165a697",
+    "0b17a146-2934-46c7-8727-73ff6b6483e8",
+    "0e47de2a-32e0-456c-a366-8c607ef7a9d2",
+    "66399b0d-8fda-4618-95c4-bfc6191617e9"
+  ],
+  "multi_apps": [
+    "227d2f97-562b-4ccb-ae47-a5ec9e142fbb",
+    "81c425f5-78f3-4771-afd6-3d2973825947",
+    "91190194-f406-4cd6-b3f9-c43fac942b22",
+    "a503b07f-9119-456b-b75d-f5146737d24f"
+  ],
+  "os": [
+    "3ce045a0-877b-42aa-8d2c-b4a863336ab8",
+    "5c1075ca-bb34-46a3-a7a0-029bd7463e79",
+    "a4d98375-215b-4a4d-aee9-3d4370fccc41",
+    "e0df059f-28a6-4169-924f-b9623e7184cc"
+  ],
+  "thunderbird": [
+    "3f28fe4f-5d9d-4994-a456-efd78cfae1a3",
+    "3f49d2cc-f400-4e7d-90cc-9b18e401cc31",
+    "9b7bc335-06b5-4cd3-9119-1a649c478509",
+    "a10b69e1-6034-4a2b-93e1-571d45194f75"
+  ],
+  "vlc": [
+    "386dbd0e-0241-4a0a-b6a2-6704fba26b1c",
+    "59f21cfb-0120-4326-b255-a5b827b38967",
+    "8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89",
+    "fba2c100-79e8-42df-ae74-b592418d54f4"
+  ],
+  "vs_code": [
+    "0512bb38-d531-4acf-9e7e-0add90816068",
+    "0ed39f63-6049-43d4-ba4d-5fa2fe04a951",
+    "57242fad-77ca-454f-b71b-f187181a9f23",
+    "ec71221e-ac43-46f9-89b8-ee7d80f7e1c5"
+  ]
+}

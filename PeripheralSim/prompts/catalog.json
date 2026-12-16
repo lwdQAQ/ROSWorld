@@ -1,0 +1,48 @@
+{
+  "image_labels": {
+    "eye": "Image 1: seated eye camera, full scene.",
+    "monitor": "Image 1: fixed camera of the complete physical monitor; use its reported calibration.",
+    "top": "Image 2: overhead physical scene camera. Use it to judge hand-to-keyboard and hand-to-mouse alignment; it is not a GUI screenshot."
+  },
+  "robots": {
+    "franka_probe": {
+      "version": "single-arm-probe-tip-v1",
+      "en": "single_probe.en.txt",
+      "zh": "single_probe.zh.txt",
+      "image_labels": {
+        "eye": "Image 1: Eye.",
+        "monitor": "Image 1: Eye.",
+        "top": "Image 2: Top."
+      }
+    },
+    "dual_franka_inspire": {
+      "version": "dual-inspire-wrist-v3-neutral-20261104",
+      "en": "dual_inspire.en.txt",
+      "zh": "dual_inspire.zh.txt"
+    },
+    "default_single": {
+      "version": "generic-motor-v2",
+      "en": "generic_single.en.txt",
+      "template": true,
+      "stage1": "stage1.en.txt"
+    },
+    "default_dual": {
+      "version": "generic-motor-v2",
+      "en": "generic_dual.en.txt",
+      "template": true,
+      "stage1": "stage1.en.txt"
+    },
+    "franka_inspire": {
+      "version": "generic-motor-v2",
+      "en": "generic_single.en.txt",
+      "template": true,
+      "stage1": "stage1.en.txt"
+    },
+    "dual_franka_probe": {
+      "version": "generic-motor-v2",
+      "en": "generic_dual.en.txt",
+      "template": true,
+      "stage1": "stage1.en.txt"
+    }
+  }
+}

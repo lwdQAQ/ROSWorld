@@ -1,0 +1,36 @@
+schema_version: 1
+id: rosworld_full40
+track: embodied_motor_sequence
+embodied_only: true
+task_set: tasks/full40.json
+embodiment_profile: configs/common/franka_probe.yaml
+attempts_per_model_task: 1
+policy_cameras:
+- eye
+- top
+api_format: chat_completions
+credentials_env: .env
+models:
+- label: Configured model
+  id: ${OSWORLD_MODEL}
+  gpu: 0
+  reasoning_effort: max
+output_root: runs
+intermediate_evaluation: false
+stage1_input_rules: false
+episode_retries: 0
+max_model_steps: 100
+protocol_revision: embodied-v2.5-full40
+transport_errors_count_toward_budget: false
+transport_retry_limit: null
+transport_backoff_s:
+- 15
+- 30
+- 60
+control_mode: motor
+embodiments:
+  franka_probe: configs/common/franka_probe.yaml
+  franka_inspire: configs/common/franka_inspire.yaml
+  dual_franka_probe: configs/common/dual_franka_probe.yaml
+  dual_franka_inspire: configs/common/dual_franka_inspire.yaml
+input_pattern_diagnostics_only: true

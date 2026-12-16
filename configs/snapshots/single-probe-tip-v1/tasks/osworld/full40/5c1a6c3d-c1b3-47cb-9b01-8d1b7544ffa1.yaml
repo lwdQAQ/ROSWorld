@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_5c1a6c3d-c1b3-47cb-9b01-8d1b7544ffa1
+instruction: "Bold the text on slide 1. Make the title of size 44pt and underline it on slide 1."
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_impress/5c1a6c3d-c1b3-47cb-9b01-8d1b7544ffa1.json
+parameters: {}
+success: osworld

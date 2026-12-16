@@ -1,0 +1,7 @@
+schema_version: 1
+id: stage1_vs_code
+instruction: Please help me create a new python file named "test.py" via VS Code and
+  save it at "/home/user/Desktop".
+osworld_task_path: OSWorld/evaluation_examples/examples/vs_code/57242fad-77ca-454f-b71b-f187181a9f23.json
+parameters: {}
+success: osworld

@@ -1,0 +1,73 @@
+#usda 1.0
+(
+    defaultPrim = "Probe"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Probe" (
+    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+)
+{
+    point3f physics:centerOfMass = (0.022417217, 0, 0)
+    float3 physics:diagonalInertia = (0.0000014504358, 0.00006552237, 0.00006552237)
+    bool physics:kinematicEnabled = 0
+    float physics:mass = 0.029002547
+    quatf physics:principalAxes = (1, 0, 0, 0)
+
+    def "Materials"
+    {
+        def Material "Contact" (
+            prepend apiSchemas = ["PhysicsMaterialAPI"]
+        )
+        {
+            float physics:dynamicFriction = 0.8
+            float physics:restitution = 0
+            float physics:staticFriction = 1
+        }
+    }
+
+    def Cylinder "Mount" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        uniform token axis = "X"
+        double height = 0.008
+        rel material:binding:physics = </Probe/Materials/Contact>
+        custom float physxCollision:contactOffset = 0.00015
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.25, 0.28, 0.32)]
+        double radius = 0.012
+        double3 xformOp:translate = (-0.004, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Cylinder "Shaft" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        uniform token axis = "X"
+        double height = 0.16
+        rel material:binding:physics = </Probe/Materials/Contact>
+        custom float physxCollision:contactOffset = 0.00015
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.65, 0.68, 0.72)]
+        double radius = 0.0015
+        double3 xformOp:translate = (0.08, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+
+    def Sphere "Tip" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+    )
+    {
+        rel material:binding:physics = </Probe/Materials/Contact>
+        custom float physxCollision:contactOffset = 0.00015
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.15, 0.35, 0.45)]
+        double radius = 0.003
+        double3 xformOp:translate = (0.16, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate"]
+    }
+}
+

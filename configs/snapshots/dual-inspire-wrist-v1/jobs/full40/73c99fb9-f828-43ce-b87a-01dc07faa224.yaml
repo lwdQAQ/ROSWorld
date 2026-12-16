@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/libreoffice_impress.yaml
+id: full40_73c99fb9-f828-43ce-b87a-01dc07faa224
+task: tasks/osworld/full40/73c99fb9-f828-43ce-b87a-01dc07faa224.yaml

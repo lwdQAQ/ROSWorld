@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_2a729ded-3296-423d-aec4-7dd55ed5fbb3
+instruction: "Could you make the background of this image transparent for me?"
+osworld_task_path: OSWorld/evaluation_examples/examples/gimp/2a729ded-3296-423d-aec4-7dd55ed5fbb3.json
+parameters: {}
+success: osworld

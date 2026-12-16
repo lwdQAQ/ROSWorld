@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "id": "rigid_probe",
+  "parameters": {
+    "tip_center_x_m": 0.16,
+    "shaft_radius_m": 0.0015,
+    "tip_radius_m": 0.003,
+    "mount_radius_m": 0.012,
+    "mount_thickness_m": 0.008,
+    "shaft_density_kg_m3": 7850,
+    "tip_density_kg_m3": 1100,
+    "mount_mass_kg": 0.02,
+    "static_friction": 1.0,
+    "dynamic_friction": 0.8
+  },
+  "root_prim": "/Probe",
+  "tip_local_m": [
+    0.16,
+    0,
+    0
+  ],
+  "tip_radius_m": 0.003,
+  "mass_kg": 0.02900254790812691,
+  "center_of_mass_m": [
+    0.022417216592013373,
+    0,
+    0
+  ],
+  "diagonal_inertia_kg_m2": [
+    1.450435773892621e-06,
+    6.552236781807815e-05,
+    6.552236781807815e-05
+  ],
+  "active_dofs": 0,
+  "usd_sha256": "678ed61e38d767a26a1889bac5cbe4ccba75500dabae2b97a2d23a238008dd75",
+  "scope": "Parameterized simulation tool; dimensions and material are not hardware-calibrated"
+}

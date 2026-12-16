@@ -1,0 +1,32 @@
+{
+  "chrome": [
+    "2ad9387a-65d8-4e33-ad5b-7580065a27ca"
+  ],
+  "gimp": [
+    "7b7617bd-57cc-468e-9c91-40c4ec2bcb3d"
+  ],
+  "libreoffice_calc": [
+    "ecb0df7a-4e8d-4a03-b162-053391d3afaf"
+  ],
+  "libreoffice_impress": [
+    "73c99fb9-f828-43ce-b87a-01dc07faa224"
+  ],
+  "libreoffice_writer": [
+    "0810415c-bde4-4443-9047-d5f70165a697"
+  ],
+  "multi_apps": [
+    "a503b07f-9119-456b-b75d-f5146737d24f"
+  ],
+  "os": [
+    "e0df059f-28a6-4169-924f-b9623e7184cc"
+  ],
+  "thunderbird": [
+    "a10b69e1-6034-4a2b-93e1-571d45194f75"
+  ],
+  "vlc": [
+    "fba2c100-79e8-42df-ae74-b592418d54f4"
+  ],
+  "vs_code": [
+    "57242fad-77ca-454f-b71b-f187181a9f23"
+  ]
+}

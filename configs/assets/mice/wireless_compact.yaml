@@ -1,0 +1,25 @@
+schema_version: 1
+id: wireless_mouse_compact
+usd_path: assets/mouse/mouse.usdz
+metadata_path: assets/mouse/mouse.json
+position_m:
+- 0.31
+- -0.045
+- 0
+# 2026-11-12 (user decision): realistic micro-switch force. Operating force 0.8 N at the
+# 0.55 mm press threshold (Omron D2FC-F-7N class: OF 0.74 N max, pre-travel 0.5 mm max);
+# release threshold moved 0.25 -> 0.21 mm so the release force keeps the old RF/OF ratio
+# (0.27 N). Applied by PeripheralSim/robot_scene.apply_mouse_buttons (drive stiffness
+# 600 -> 1561.6 N/m). The frozen benchmark snapshots (configs/snapshots/*-v1) keep the
+# legacy light switches (0.27 N / 0.09 N) used by all published results.
+buttons:
+  operating_force_N: 0.8
+device:
+  dpi: 800
+  tracking_height_m: 0.003
+  max_tilt_deg: 25
+  press_m: 0.00055
+  release_m: 0.00021
+  debounce_s: 0.008
+  detents_per_turn: 24
+  detent_torque_Nm: 4.0e-05

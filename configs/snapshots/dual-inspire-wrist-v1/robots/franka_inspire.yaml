@@ -1,0 +1,131 @@
+schema_version: 1
+arm_usd_path: assets/robots/Franka/franka.usd
+interaction_mode: motor
+base_position_m:
+- 0.3
+- -0.43
+- -0.2
+base_yaw_deg: 180
+reset_palm_position_m:
+- 0.22
+- -0.08
+- 0.3
+hand_mount_position_m:
+- 0
+- 0
+- 0.015
+hand_mount_quaternion_wxyz:
+- 1
+- 0
+- 0
+- 0
+tip_radius_m: 0
+fingertip_tool: false
+self_collisions: true
+controller:
+  trajectory_hz: 30
+  ik_damping: 0.002
+  position_error_clip_m: 0.015
+  rotation_error_clip_rad: 0.15
+  joint_step_clip_rad: 0.005
+drives:
+  arm_stiffness: 10000
+  arm_damping: 150
+  arm_max_force:
+  - 87
+  - 87
+  - 87
+  - 87
+  - 12
+  - 12
+  - 12
+  hand_stiffness: 0.872664626
+  hand_damping: 0.006981317
+  hand_max_force: 1
+id: franka_inspire_right
+backend: franka_inspire
+reset_arm_rad:
+- -1.009840660774453
+- -1.2181311234787644
+- -0.3356550769014826
+- -2.944183176698782
+- -2.185773494971367
+- 2.6214124611782426
+- -1.2326116996478111
+palm_anchor_local_m:
+- 0
+- 0
+- 0.085
+palm_forward_local:
+- 0
+- 0
+- 1
+palm_normal_local:
+- 1
+- 0
+- 0
+hand_side: right
+hand_usd_path: assets/robots/InspireHand/right.usda
+hand_metadata_path: assets/robots/InspireHand/right.json
+hand_root_body: base
+hand_mount_local_m:
+- 0.0
+- 0.0
+- 0.0
+hand_joint_names:
+- thumb_proximal_yaw_joint
+- thumb_proximal_pitch_joint
+- index_proximal_joint
+- middle_proximal_joint
+- ring_proximal_joint
+- pinky_proximal_joint
+all_hand_joint_names:
+- thumb_proximal_yaw_joint
+- thumb_proximal_pitch_joint
+- thumb_intermediate_joint
+- thumb_distal_joint
+- index_proximal_joint
+- index_intermediate_joint
+- middle_proximal_joint
+- middle_intermediate_joint
+- ring_proximal_joint
+- ring_intermediate_joint
+- pinky_proximal_joint
+- pinky_intermediate_joint
+mimic_joints:
+  thumb_intermediate_joint:
+    joint: thumb_proximal_pitch_joint
+    multiplier: 1.334
+    offset: 0.0
+  thumb_distal_joint:
+    joint: thumb_proximal_pitch_joint
+    multiplier: 0.667
+    offset: 0.0
+  index_intermediate_joint:
+    joint: index_proximal_joint
+    multiplier: 1.06399
+    offset: -0.04545
+  middle_intermediate_joint:
+    joint: middle_proximal_joint
+    multiplier: 1.06399
+    offset: -0.04545
+  ring_intermediate_joint:
+    joint: ring_proximal_joint
+    multiplier: 1.06399
+    offset: -0.04545
+  pinky_intermediate_joint:
+    joint: pinky_proximal_joint
+    multiplier: 1.06399
+    offset: -0.04545
+reset_hand_rad:
+- 1.2
+- 0.12
+- 0.12
+- 0.12
+- 0.12
+- 0.12
+tip_body_name: index_intermediate
+tip_local_m:
+- -0.0008000000000000004
+- 0.04500000000000001
+- -0.005000000000000001

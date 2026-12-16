@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/thunderbird.yaml
+id: full40_3f49d2cc-f400-4e7d-90cc-9b18e401cc31
+task: tasks/osworld/full40/3f49d2cc-f400-4e7d-90cc-9b18e401cc31.yaml

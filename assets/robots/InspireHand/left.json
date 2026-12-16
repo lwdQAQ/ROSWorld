@@ -1,0 +1,144 @@
+{
+  "name": "InspireHand",
+  "side": "left",
+  "source_urdf": "sources/InspireHand/inspire_hand_left.urdf",
+  "root_body": "base",
+  "mount_local_m": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_names": [
+    "thumb_proximal_yaw_joint",
+    "thumb_proximal_pitch_joint",
+    "thumb_intermediate_joint",
+    "thumb_distal_joint",
+    "index_proximal_joint",
+    "index_intermediate_joint",
+    "middle_proximal_joint",
+    "middle_intermediate_joint",
+    "ring_proximal_joint",
+    "ring_intermediate_joint",
+    "pinky_proximal_joint",
+    "pinky_intermediate_joint"
+  ],
+  "hand_joint_names": [
+    "thumb_proximal_yaw_joint",
+    "thumb_proximal_pitch_joint",
+    "index_proximal_joint",
+    "middle_proximal_joint",
+    "ring_proximal_joint",
+    "pinky_proximal_joint"
+  ],
+  "mimic_joints": {
+    "thumb_intermediate_joint": {
+      "joint": "thumb_proximal_pitch_joint",
+      "multiplier": 1.334,
+      "offset": 0.0
+    },
+    "thumb_distal_joint": {
+      "joint": "thumb_proximal_pitch_joint",
+      "multiplier": 0.667,
+      "offset": 0.0
+    },
+    "index_intermediate_joint": {
+      "joint": "index_proximal_joint",
+      "multiplier": 1.06399,
+      "offset": -0.04545
+    },
+    "middle_intermediate_joint": {
+      "joint": "middle_proximal_joint",
+      "multiplier": 1.06399,
+      "offset": -0.04545
+    },
+    "ring_intermediate_joint": {
+      "joint": "ring_proximal_joint",
+      "multiplier": 1.06399,
+      "offset": -0.04545
+    },
+    "pinky_intermediate_joint": {
+      "joint": "pinky_proximal_joint",
+      "multiplier": 1.06399,
+      "offset": -0.04545
+    }
+  },
+  "joint_limits_rad": {
+    "thumb_proximal_yaw_joint": [
+      0.0,
+      1.308
+    ],
+    "thumb_proximal_pitch_joint": [
+      0.0,
+      0.5997001499250375
+    ],
+    "thumb_intermediate_joint": [
+      0.0,
+      0.8
+    ],
+    "thumb_distal_joint": [
+      0.0,
+      0.4
+    ],
+    "index_proximal_joint": [
+      0.0,
+      1.47
+    ],
+    "index_intermediate_joint": [
+      -0.04545,
+      1.56
+    ],
+    "middle_proximal_joint": [
+      0.0,
+      1.47
+    ],
+    "middle_intermediate_joint": [
+      -0.04545,
+      1.56
+    ],
+    "ring_proximal_joint": [
+      0.0,
+      1.47
+    ],
+    "ring_intermediate_joint": [
+      -0.04545,
+      1.56
+    ],
+    "pinky_proximal_joint": [
+      0.0,
+      1.47
+    ],
+    "pinky_intermediate_joint": [
+      -0.04545,
+      1.56
+    ]
+  },
+  "mass_kg": 0.1917902,
+  "tip_body": "index_intermediate",
+  "tip_local_m": [
+    -0.0008000000000000004,
+    -0.04499999999999996,
+    -0.005000000000000001
+  ],
+  "fixed_link_representatives": {
+    "base": "base",
+    "hand_base_link": "base",
+    "thumb_proximal_base": "thumb_proximal_base",
+    "thumb_proximal": "thumb_proximal",
+    "thumb_intermediate": "thumb_intermediate",
+    "thumb_distal": "thumb_distal",
+    "index_proximal": "index_proximal",
+    "index_intermediate": "index_intermediate",
+    "middle_proximal": "middle_proximal",
+    "middle_intermediate": "middle_intermediate",
+    "ring_proximal": "ring_proximal",
+    "ring_intermediate": "ring_intermediate",
+    "pinky_proximal": "pinky_proximal",
+    "pinky_intermediate": "pinky_intermediate",
+    "thumb_tip": "thumb_distal",
+    "index_tip": "index_intermediate",
+    "middle_tip": "middle_intermediate",
+    "ring_tip": "ring_intermediate",
+    "pinky_tip": "pinky_intermediate"
+  },
+  "collision_approximation": "source primitives and convex hulls of source collision meshes"
+}

@@ -1,0 +1,17 @@
+schema_version: 1
+id: wireless_mouse_compact
+usd_path: assets/mouse/mouse.usdz
+metadata_path: assets/mouse/mouse.json
+position_m:
+- 0.31
+- -0.045
+- 0
+device:
+  dpi: 800
+  tracking_height_m: 0.003
+  max_tilt_deg: 25
+  press_m: 0.00055
+  release_m: 0.00025
+  debounce_s: 0.008
+  detents_per_turn: 24
+  detent_torque_Nm: 4.0e-05

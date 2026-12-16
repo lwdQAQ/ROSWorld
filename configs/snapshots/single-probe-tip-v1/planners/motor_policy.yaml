@@ -1,0 +1,7 @@
+schema_version: 1
+id: motor_policy
+mode: motor_policy
+api_format: responses
+credentials_env: .env
+max_steps: 100
+reasoning_effort: max

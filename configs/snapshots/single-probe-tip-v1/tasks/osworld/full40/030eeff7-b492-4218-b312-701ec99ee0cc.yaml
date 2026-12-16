@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_030eeff7-b492-4218-b312-701ec99ee0cc
+instruction: "Can you enable the 'Do Not Track' feature in Chrome to enhance my online privacy?"
+osworld_task_path: OSWorld/evaluation_examples/examples/chrome/030eeff7-b492-4218-b312-701ec99ee0cc.json
+parameters: {}
+success: osworld

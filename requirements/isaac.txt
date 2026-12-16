@@ -1,0 +1,8 @@
+# Install inside Isaac Sim 4.1 using its python.sh; retain its bundled USD/PhysX.
+# Never install usd-core here. Existing compatible bundled packages may satisfy these.
+PyYAML>=6,<7
+requests>=2.31,<3
+psutil>=5.9,<7
+Pillow>=10,<12
+scipy>=1.10,<1.16
+numpy>=1.23,<2

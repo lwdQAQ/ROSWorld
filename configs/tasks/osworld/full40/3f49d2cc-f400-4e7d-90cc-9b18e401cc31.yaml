@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_3f49d2cc-f400-4e7d-90cc-9b18e401cc31
+instruction: "I've got a bunch of email accounts in Thunderbird, and it's a hassle to check them one by one. Can you show me how to set up a unified inbox so I can see all my emails in one place?"
+osworld_task_path: OSWorld/evaluation_examples/examples/thunderbird/3f49d2cc-f400-4e7d-90cc-9b18e401cc31.json
+parameters: {}
+success: osworld

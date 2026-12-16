@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_227d2f97-562b-4ccb-ae47-a5ec9e142fbb
+instruction: "I've stored my .xcf file on the Desktop. Can you assist me in copying the image and pasting it into a LibreOffice Writer document? Save the document as 'image.docx' on the Desktop, please."
+osworld_task_path: OSWorld/evaluation_examples/examples/multi_apps/227d2f97-562b-4ccb-ae47-a5ec9e142fbb.json
+parameters: {}
+success: osworld

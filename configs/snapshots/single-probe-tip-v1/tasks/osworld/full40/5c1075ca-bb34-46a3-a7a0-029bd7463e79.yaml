@@ -1,0 +1,7 @@
+schema_version: 1
+id: full40_5c1075ca-bb34-46a3-a7a0-029bd7463e79
+instruction: Copy all files matching "*failed.ipynb" in the current directory tree
+  to "./fails" preserving the directory hierarchy
+osworld_task_path: OSWorld/evaluation_examples/examples/os/5c1075ca-bb34-46a3-a7a0-029bd7463e79.json
+parameters: {}
+success: osworld

@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_0b17a146-2934-46c7-8727-73ff6b6483e8
+instruction: "Help me change the 2 in \"H2O\" to a subscript."
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_writer/0b17a146-2934-46c7-8727-73ff6b6483e8.json
+parameters: {}
+success: osworld

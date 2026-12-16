@@ -1,0 +1,55 @@
+schema_version: 1
+id: franka_probe_left
+backend: franka_probe
+arm_usd_path: assets/robots/Franka/franka.usd
+probe_usd_path: assets/robots/probe/probe.usda
+probe_metadata_path: assets/robots/probe/probe.json
+base_position_m:
+- -0.3
+- -0.43
+- -0.2
+base_yaw_deg: 0
+reset_arm_rad:
+- 0.6003405233388803
+- -1.7577990987952838
+- 0.7684538079617425
+- -2.6836333699438146
+- 0.8914879791083699
+- 1.0711754204970096
+- 0.9579912616597063
+probe_mount_position_m:
+- 0
+- 0
+- 0.015
+probe_mount_quaternion_wxyz:
+- 0.7071067811865476
+- 0
+- -0.7071067811865476
+- 0
+tip_local_m:
+- 0.16
+- 0
+- 0
+tip_radius_m: 0.003
+fingertip_tool: true
+self_collisions: true
+controller:
+  trajectory_hz: 30
+  tip_success_tolerance_m: 0.003
+  ik_damping: 0.002
+  position_error_clip_m: 0.015
+  rotation_error_clip_rad: 0.15
+  joint_step_clip_rad: 0.005
+  bounded_tip_ik: true
+  ik_settle_timeout_s: 4
+drives:
+  arm_stiffness: 10000
+  arm_damping: 150
+  arm_max_force:
+  - 87
+  - 87
+  - 87
+  - 87
+  - 12
+  - 12
+  - 12

@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_a503b07f-9119-456b-b75d-f5146737d24f
+instruction: "I have an image of my receipt located in /home/user. I'm looking to transform it into a PDF file. Can you assist me with this task? Save the resulting PDF as \"receipt.pdf\" on the desktop."
+osworld_task_path: OSWorld/evaluation_examples/examples/multi_apps/a503b07f-9119-456b-b75d-f5146737d24f.json
+parameters: {}
+success: osworld

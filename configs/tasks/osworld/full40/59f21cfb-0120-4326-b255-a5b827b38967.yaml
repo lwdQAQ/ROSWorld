@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_59f21cfb-0120-4326-b255-a5b827b38967
+instruction: "Could you play the music video that's saved on my desktop for me via vlc?"
+osworld_task_path: OSWorld/evaluation_examples/examples/vlc/59f21cfb-0120-4326-b255-a5b827b38967.json
+parameters: {}
+success: osworld

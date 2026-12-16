@@ -1,0 +1,12 @@
+schema_version: 1
+id: ansi104_compact
+usd_path: assets/keyboard/keyboard.usdz
+metadata_path: assets/keyboard/keyboard.json
+position_m:
+- 0
+- -0.03
+- 0
+device:
+  press_m: 0.002
+  release_m: 0.001
+  debounce_s: 0.008

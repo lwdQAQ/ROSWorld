@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_3f28fe4f-5d9d-4994-a456-efd78cfae1a3
+instruction: "Set up a plain text signature for my email account in Thunderbird. The first line is my name \"Anonym\" and the second line is my affiliation \"XYZ Lab\"."
+osworld_task_path: OSWorld/evaluation_examples/examples/thunderbird/3f28fe4f-5d9d-4994-a456-efd78cfae1a3.json
+parameters: {}
+success: osworld

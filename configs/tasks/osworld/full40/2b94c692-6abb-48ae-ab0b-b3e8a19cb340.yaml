@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_2b94c692-6abb-48ae-ab0b-b3e8a19cb340
+instruction: "Move the image to the right side on Slide 2."
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_impress/2b94c692-6abb-48ae-ab0b-b3e8a19cb340.json
+parameters: {}
+success: osworld

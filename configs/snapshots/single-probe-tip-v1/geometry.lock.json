@@ -1,0 +1,1147 @@
+{
+  "franka_probe": {
+    "robot": {
+      "schema_version": 1,
+      "id": "franka_probe",
+      "backend": "franka_probe",
+      "arm_usd_path": "assets/robots/Franka/franka.usd",
+      "probe_usd_path": "assets/robots/probe/probe.usda",
+      "probe_metadata_path": "assets/robots/probe/probe.json",
+      "base_position_m": [
+        0.3,
+        -0.43,
+        -0.2
+      ],
+      "base_yaw_deg": 180,
+      "reset_arm_rad": [
+        -0.6003405233388803,
+        -1.7577990987952838,
+        -0.7684538079617425,
+        -2.6836333699438146,
+        -0.8914879791083699,
+        1.0711754204970096,
+        -0.9579912616597063
+      ],
+      "probe_mount_position_m": [
+        0,
+        0,
+        0.015
+      ],
+      "probe_mount_quaternion_wxyz": [
+        0.7071067811865476,
+        0,
+        -0.7071067811865476,
+        0
+      ],
+      "tip_local_m": [
+        0.16,
+        0,
+        0
+      ],
+      "tip_radius_m": 0.003,
+      "fingertip_tool": true,
+      "self_collisions": true,
+      "controller": {
+        "trajectory_hz": 30,
+        "tip_success_tolerance_m": 0.003,
+        "ik_damping": 0.002,
+        "position_error_clip_m": 0.015,
+        "rotation_error_clip_rad": 0.15,
+        "joint_step_clip_rad": 0.005,
+        "bounded_tip_ik": true,
+        "ik_settle_timeout_s": 4
+      },
+      "drives": {
+        "arm_stiffness": 10000,
+        "arm_damping": 150,
+        "arm_max_force": [
+          87,
+          87,
+          87,
+          87,
+          12,
+          12,
+          12
+        ]
+      }
+    },
+    "scene": {
+      "schema_version": 1,
+      "id": "probe_desk",
+      "physics_hz": 480,
+      "render_hz": 60,
+      "settle_s": 0.5,
+      "mouse_batch_s": 0.05,
+      "table_size_m": [
+        1.2,
+        0.9,
+        0.03
+      ],
+      "table_material": {
+        "static_friction": 0.5,
+        "dynamic_friction": 0.4,
+        "restitution": 0.0
+      },
+      "eye_camera": {
+        "position_m": [
+          0.0,
+          -0.55,
+          0.33
+        ],
+        "look_at_m": [
+          0.0,
+          0.16,
+          0.33
+        ],
+        "resolution": [
+          3840,
+          2560
+        ],
+        "focal_length_mm": 12.787305576715296,
+        "role": "workstation",
+        "vertical_aperture_offset_mm": -2.671295141994048
+      },
+      "scene_camera": {
+        "position_m": [
+          0.85,
+          -1.15,
+          0.85
+        ],
+        "look_at_m": [
+          0.0,
+          -0.12,
+          0.25
+        ]
+      },
+      "top_camera": {
+        "enabled": true,
+        "role": "manipulation",
+        "position_m": [
+          0.07,
+          -0.16,
+          1.3
+        ],
+        "look_at_m": [
+          0.07,
+          -0.16,
+          0.02
+        ],
+        "resolution": [
+          2560,
+          1920
+        ],
+        "focal_length_mm": 16
+      }
+    },
+    "assets": {
+      "keyboard": {
+        "schema_version": 1,
+        "id": "ansi104_compact",
+        "usd_path": "assets/keyboard/keyboard.usdz",
+        "metadata_path": "assets/keyboard/keyboard.json",
+        "position_m": [
+          0,
+          -0.03,
+          0
+        ],
+        "device": {
+          "press_m": 0.002,
+          "release_m": 0.001,
+          "debounce_s": 0.008
+        }
+      },
+      "mouse": {
+        "schema_version": 1,
+        "id": "wireless_mouse_compact",
+        "usd_path": "assets/mouse/mouse.usdz",
+        "metadata_path": "assets/mouse/mouse.json",
+        "position_m": [
+          0.31,
+          -0.045,
+          0
+        ],
+        "device": {
+          "dpi": 800,
+          "tracking_height_m": 0.003,
+          "max_tilt_deg": 25,
+          "press_m": 0.00055,
+          "release_m": 0.00025,
+          "debounce_s": 0.008,
+          "detents_per_turn": 24,
+          "detent_torque_Nm": 4e-05
+        }
+      },
+      "monitor": {
+        "schema_version": 1,
+        "id": "desk36_compact",
+        "panel_width_m": 0.7965,
+        "panel_height_m": 0.448,
+        "panel_y_m": 0.16,
+        "panel_center_z_m": 0.33
+      }
+    }
+  },
+  "franka_inspire": {
+    "robot": {
+      "schema_version": 1,
+      "arm_usd_path": "assets/robots/Franka/franka.usd",
+      "interaction_mode": "motor",
+      "base_position_m": [
+        0.3,
+        -0.43,
+        -0.2
+      ],
+      "base_yaw_deg": 180,
+      "reset_palm_position_m": [
+        0.22,
+        -0.08,
+        0.3
+      ],
+      "hand_mount_position_m": [
+        0,
+        0,
+        0.015
+      ],
+      "hand_mount_quaternion_wxyz": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "tip_radius_m": 0,
+      "fingertip_tool": false,
+      "self_collisions": true,
+      "controller": {
+        "trajectory_hz": 30,
+        "ik_damping": 0.002,
+        "position_error_clip_m": 0.015,
+        "rotation_error_clip_rad": 0.15,
+        "joint_step_clip_rad": 0.005
+      },
+      "drives": {
+        "arm_stiffness": 10000,
+        "arm_damping": 150,
+        "arm_max_force": [
+          87,
+          87,
+          87,
+          87,
+          12,
+          12,
+          12
+        ],
+        "hand_stiffness": 0.872664626,
+        "hand_damping": 0.006981317,
+        "hand_max_force": 1
+      },
+      "id": "franka_inspire_right",
+      "backend": "franka_inspire",
+      "reset_arm_rad": [
+        -1.009840660774453,
+        -1.2181311234787644,
+        -0.3356550769014826,
+        -2.944183176698782,
+        -2.185773494971367,
+        2.6214124611782426,
+        -1.2326116996478111
+      ],
+      "palm_anchor_local_m": [
+        0,
+        0,
+        0.085
+      ],
+      "palm_forward_local": [
+        0,
+        0,
+        1
+      ],
+      "palm_normal_local": [
+        1,
+        0,
+        0
+      ],
+      "hand_side": "right",
+      "hand_usd_path": "assets/robots/InspireHand/right.usda",
+      "hand_metadata_path": "assets/robots/InspireHand/right.json",
+      "hand_root_body": "base",
+      "hand_mount_local_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "hand_joint_names": [
+        "thumb_proximal_yaw_joint",
+        "thumb_proximal_pitch_joint",
+        "index_proximal_joint",
+        "middle_proximal_joint",
+        "ring_proximal_joint",
+        "pinky_proximal_joint"
+      ],
+      "all_hand_joint_names": [
+        "thumb_proximal_yaw_joint",
+        "thumb_proximal_pitch_joint",
+        "thumb_intermediate_joint",
+        "thumb_distal_joint",
+        "index_proximal_joint",
+        "index_intermediate_joint",
+        "middle_proximal_joint",
+        "middle_intermediate_joint",
+        "ring_proximal_joint",
+        "ring_intermediate_joint",
+        "pinky_proximal_joint",
+        "pinky_intermediate_joint"
+      ],
+      "mimic_joints": {
+        "thumb_intermediate_joint": {
+          "joint": "thumb_proximal_pitch_joint",
+          "multiplier": 1.334,
+          "offset": 0.0
+        },
+        "thumb_distal_joint": {
+          "joint": "thumb_proximal_pitch_joint",
+          "multiplier": 0.667,
+          "offset": 0.0
+        },
+        "index_intermediate_joint": {
+          "joint": "index_proximal_joint",
+          "multiplier": 1.06399,
+          "offset": -0.04545
+        },
+        "middle_intermediate_joint": {
+          "joint": "middle_proximal_joint",
+          "multiplier": 1.06399,
+          "offset": -0.04545
+        },
+        "ring_intermediate_joint": {
+          "joint": "ring_proximal_joint",
+          "multiplier": 1.06399,
+          "offset": -0.04545
+        },
+        "pinky_intermediate_joint": {
+          "joint": "pinky_proximal_joint",
+          "multiplier": 1.06399,
+          "offset": -0.04545
+        }
+      },
+      "reset_hand_rad": [
+        1.2,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "tip_body_name": "index_intermediate",
+      "tip_local_m": [
+        -0.0008000000000000004,
+        0.04500000000000001,
+        -0.005000000000000001
+      ]
+    },
+    "scene": {
+      "schema_version": 1,
+      "id": "dual_arm_desk",
+      "physics_hz": 480,
+      "render_hz": 60,
+      "settle_s": 0.5,
+      "mouse_batch_s": 0.05,
+      "table_size_m": [
+        1.2,
+        0.9,
+        0.03
+      ],
+      "table_material": {
+        "static_friction": 0.5,
+        "dynamic_friction": 0.4,
+        "restitution": 0.0
+      },
+      "eye_camera": {
+        "position_m": [
+          0.0,
+          -0.55,
+          0.33
+        ],
+        "look_at_m": [
+          0.0,
+          0.16,
+          0.33
+        ],
+        "resolution": [
+          3840,
+          2560
+        ],
+        "focal_length_mm": 12.787305576715296,
+        "role": "workstation",
+        "vertical_aperture_offset_mm": -2.671295141994048
+      },
+      "scene_camera": {
+        "position_m": [
+          0.85,
+          -1.15,
+          0.85
+        ],
+        "look_at_m": [
+          0.0,
+          -0.12,
+          0.25
+        ]
+      },
+      "top_camera": {
+        "enabled": true,
+        "role": "manipulation",
+        "position_m": [
+          0.07,
+          -0.16,
+          1.3
+        ],
+        "look_at_m": [
+          0.07,
+          -0.16,
+          0.02
+        ],
+        "resolution": [
+          2560,
+          1920
+        ],
+        "focal_length_mm": 16
+      }
+    },
+    "assets": {
+      "keyboard": {
+        "schema_version": 1,
+        "id": "ansi104_compact",
+        "usd_path": "assets/keyboard/keyboard.usdz",
+        "metadata_path": "assets/keyboard/keyboard.json",
+        "position_m": [
+          0,
+          -0.03,
+          0
+        ],
+        "device": {
+          "press_m": 0.002,
+          "release_m": 0.001,
+          "debounce_s": 0.008
+        }
+      },
+      "mouse": {
+        "schema_version": 1,
+        "id": "wireless_mouse_compact",
+        "usd_path": "assets/mouse/mouse.usdz",
+        "metadata_path": "assets/mouse/mouse.json",
+        "position_m": [
+          0.31,
+          -0.045,
+          0
+        ],
+        "device": {
+          "dpi": 800,
+          "tracking_height_m": 0.003,
+          "max_tilt_deg": 25,
+          "press_m": 0.00055,
+          "release_m": 0.00025,
+          "debounce_s": 0.008,
+          "detents_per_turn": 24,
+          "detent_torque_Nm": 4e-05
+        }
+      },
+      "monitor": {
+        "schema_version": 1,
+        "id": "desk36_compact",
+        "panel_width_m": 0.7965,
+        "panel_height_m": 0.448,
+        "panel_y_m": 0.16,
+        "panel_center_z_m": 0.33
+      }
+    }
+  },
+  "dual_franka_probe": {
+    "robot": {
+      "schema_version": 1,
+      "id": "dual_franka_probe",
+      "backend": "dual_franka",
+      "arms": {
+        "left": {
+          "schema_version": 1,
+          "id": "franka_probe_left",
+          "backend": "franka_probe",
+          "arm_usd_path": "assets/robots/Franka/franka.usd",
+          "probe_usd_path": "assets/robots/probe/probe.usda",
+          "probe_metadata_path": "assets/robots/probe/probe.json",
+          "base_position_m": [
+            -0.3,
+            -0.43,
+            -0.2
+          ],
+          "base_yaw_deg": 0,
+          "reset_arm_rad": [
+            0.6003405233388803,
+            -1.7577990987952838,
+            0.7684538079617425,
+            -2.6836333699438146,
+            0.8914879791083699,
+            1.0711754204970096,
+            0.9579912616597063
+          ],
+          "probe_mount_position_m": [
+            0,
+            0,
+            0.015
+          ],
+          "probe_mount_quaternion_wxyz": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865476,
+            0
+          ],
+          "tip_local_m": [
+            0.16,
+            0,
+            0
+          ],
+          "tip_radius_m": 0.003,
+          "fingertip_tool": true,
+          "self_collisions": true,
+          "controller": {
+            "trajectory_hz": 30,
+            "tip_success_tolerance_m": 0.003,
+            "ik_damping": 0.002,
+            "position_error_clip_m": 0.015,
+            "rotation_error_clip_rad": 0.15,
+            "joint_step_clip_rad": 0.005,
+            "bounded_tip_ik": true,
+            "ik_settle_timeout_s": 4
+          },
+          "drives": {
+            "arm_stiffness": 10000,
+            "arm_damping": 150,
+            "arm_max_force": [
+              87,
+              87,
+              87,
+              87,
+              12,
+              12,
+              12
+            ]
+          }
+        },
+        "right": {
+          "schema_version": 1,
+          "id": "franka_probe_right",
+          "backend": "franka_probe",
+          "arm_usd_path": "assets/robots/Franka/franka.usd",
+          "probe_usd_path": "assets/robots/probe/probe.usda",
+          "probe_metadata_path": "assets/robots/probe/probe.json",
+          "base_position_m": [
+            0.3,
+            -0.43,
+            -0.2
+          ],
+          "base_yaw_deg": 180,
+          "reset_arm_rad": [
+            -0.6003405233388803,
+            -1.7577990987952838,
+            -0.7684538079617425,
+            -2.6836333699438146,
+            -0.8914879791083699,
+            1.0711754204970096,
+            -0.9579912616597063
+          ],
+          "probe_mount_position_m": [
+            0,
+            0,
+            0.015
+          ],
+          "probe_mount_quaternion_wxyz": [
+            0.7071067811865476,
+            0,
+            -0.7071067811865476,
+            0
+          ],
+          "tip_local_m": [
+            0.16,
+            0,
+            0
+          ],
+          "tip_radius_m": 0.003,
+          "fingertip_tool": true,
+          "self_collisions": true,
+          "controller": {
+            "trajectory_hz": 30,
+            "tip_success_tolerance_m": 0.003,
+            "ik_damping": 0.002,
+            "position_error_clip_m": 0.015,
+            "rotation_error_clip_rad": 0.15,
+            "joint_step_clip_rad": 0.005,
+            "bounded_tip_ik": true,
+            "ik_settle_timeout_s": 4
+          },
+          "drives": {
+            "arm_stiffness": 10000,
+            "arm_damping": 150,
+            "arm_max_force": [
+              87,
+              87,
+              87,
+              87,
+              12,
+              12,
+              12
+            ]
+          }
+        }
+      }
+    },
+    "scene": {
+      "schema_version": 1,
+      "id": "dual_arm_desk",
+      "physics_hz": 480,
+      "render_hz": 60,
+      "settle_s": 0.5,
+      "mouse_batch_s": 0.05,
+      "table_size_m": [
+        1.2,
+        0.9,
+        0.03
+      ],
+      "table_material": {
+        "static_friction": 0.5,
+        "dynamic_friction": 0.4,
+        "restitution": 0.0
+      },
+      "eye_camera": {
+        "position_m": [
+          0.0,
+          -0.55,
+          0.33
+        ],
+        "look_at_m": [
+          0.0,
+          0.16,
+          0.33
+        ],
+        "resolution": [
+          3840,
+          2560
+        ],
+        "focal_length_mm": 12.787305576715296,
+        "role": "workstation",
+        "vertical_aperture_offset_mm": -2.671295141994048
+      },
+      "scene_camera": {
+        "position_m": [
+          0.85,
+          -1.15,
+          0.85
+        ],
+        "look_at_m": [
+          0.0,
+          -0.12,
+          0.25
+        ]
+      },
+      "top_camera": {
+        "enabled": true,
+        "role": "manipulation",
+        "position_m": [
+          0.07,
+          -0.16,
+          1.3
+        ],
+        "look_at_m": [
+          0.07,
+          -0.16,
+          0.02
+        ],
+        "resolution": [
+          2560,
+          1920
+        ],
+        "focal_length_mm": 16
+      }
+    },
+    "assets": {
+      "keyboard": {
+        "schema_version": 1,
+        "id": "ansi104_compact",
+        "usd_path": "assets/keyboard/keyboard.usdz",
+        "metadata_path": "assets/keyboard/keyboard.json",
+        "position_m": [
+          0,
+          -0.03,
+          0
+        ],
+        "device": {
+          "press_m": 0.002,
+          "release_m": 0.001,
+          "debounce_s": 0.008
+        }
+      },
+      "mouse": {
+        "schema_version": 1,
+        "id": "wireless_mouse_compact",
+        "usd_path": "assets/mouse/mouse.usdz",
+        "metadata_path": "assets/mouse/mouse.json",
+        "position_m": [
+          0.31,
+          -0.045,
+          0
+        ],
+        "device": {
+          "dpi": 800,
+          "tracking_height_m": 0.003,
+          "max_tilt_deg": 25,
+          "press_m": 0.00055,
+          "release_m": 0.00025,
+          "debounce_s": 0.008,
+          "detents_per_turn": 24,
+          "detent_torque_Nm": 4e-05
+        }
+      },
+      "monitor": {
+        "schema_version": 1,
+        "id": "desk36_compact",
+        "panel_width_m": 0.7965,
+        "panel_height_m": 0.448,
+        "panel_y_m": 0.16,
+        "panel_center_z_m": 0.33
+      }
+    }
+  },
+  "dual_franka_inspire": {
+    "robot": {
+      "schema_version": 1,
+      "id": "dual_franka_inspire",
+      "backend": "dual_franka",
+      "arms": {
+        "left": {
+          "schema_version": 1,
+          "arm_usd_path": "assets/robots/Franka/franka.usd",
+          "interaction_mode": "motor",
+          "base_position_m": [
+            -0.3,
+            -0.43,
+            -0.2
+          ],
+          "base_yaw_deg": 0,
+          "reset_palm_position_m": [
+            -0.22,
+            -0.08,
+            0.3
+          ],
+          "hand_mount_position_m": [
+            0,
+            0,
+            0.015
+          ],
+          "hand_mount_quaternion_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "tip_radius_m": 0,
+          "fingertip_tool": false,
+          "self_collisions": true,
+          "controller": {
+            "trajectory_hz": 30,
+            "ik_damping": 0.002,
+            "position_error_clip_m": 0.015,
+            "rotation_error_clip_rad": 0.15,
+            "joint_step_clip_rad": 0.005
+          },
+          "drives": {
+            "arm_stiffness": 10000,
+            "arm_damping": 150,
+            "arm_max_force": [
+              87,
+              87,
+              87,
+              87,
+              12,
+              12,
+              12
+            ],
+            "hand_stiffness": 0.872664626,
+            "hand_damping": 0.006981317,
+            "hand_max_force": 1
+          },
+          "id": "franka_inspire_left",
+          "backend": "franka_inspire",
+          "hand_side": "left",
+          "hand_usd_path": "assets/robots/InspireHand/left.usda",
+          "hand_metadata_path": "assets/robots/InspireHand/left.json",
+          "hand_root_body": "base",
+          "hand_mount_local_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hand_joint_names": [
+            "thumb_proximal_yaw_joint",
+            "thumb_proximal_pitch_joint",
+            "index_proximal_joint",
+            "middle_proximal_joint",
+            "ring_proximal_joint",
+            "pinky_proximal_joint"
+          ],
+          "all_hand_joint_names": [
+            "thumb_proximal_yaw_joint",
+            "thumb_proximal_pitch_joint",
+            "thumb_intermediate_joint",
+            "thumb_distal_joint",
+            "index_proximal_joint",
+            "index_intermediate_joint",
+            "middle_proximal_joint",
+            "middle_intermediate_joint",
+            "ring_proximal_joint",
+            "ring_intermediate_joint",
+            "pinky_proximal_joint",
+            "pinky_intermediate_joint"
+          ],
+          "mimic_joints": {
+            "thumb_intermediate_joint": {
+              "joint": "thumb_proximal_pitch_joint",
+              "multiplier": 1.334,
+              "offset": 0.0
+            },
+            "thumb_distal_joint": {
+              "joint": "thumb_proximal_pitch_joint",
+              "multiplier": 0.667,
+              "offset": 0.0
+            },
+            "index_intermediate_joint": {
+              "joint": "index_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            },
+            "middle_intermediate_joint": {
+              "joint": "middle_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            },
+            "ring_intermediate_joint": {
+              "joint": "ring_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            },
+            "pinky_intermediate_joint": {
+              "joint": "pinky_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            }
+          },
+          "reset_hand_rad": [
+            1.2,
+            0.12,
+            0.12,
+            0.12,
+            0.12,
+            0.12
+          ],
+          "tip_body_name": "index_intermediate",
+          "tip_local_m": [
+            -0.0008000000000000004,
+            -0.04499999999999996,
+            -0.005000000000000001
+          ],
+          "reset_arm_rad": [
+            1.009840660774453,
+            -1.2181311234787644,
+            0.3356550769014826,
+            -2.944183176698782,
+            2.185773494971367,
+            2.6214124611782426,
+            1.2326116996478111
+          ],
+          "palm_anchor_local_m": [
+            0,
+            0,
+            0.085
+          ],
+          "palm_forward_local": [
+            0,
+            0,
+            1
+          ],
+          "palm_normal_local": [
+            1,
+            0,
+            0
+          ]
+        },
+        "right": {
+          "schema_version": 1,
+          "arm_usd_path": "assets/robots/Franka/franka.usd",
+          "interaction_mode": "motor",
+          "base_position_m": [
+            0.3,
+            -0.43,
+            -0.2
+          ],
+          "base_yaw_deg": 180,
+          "reset_palm_position_m": [
+            0.22,
+            -0.08,
+            0.3
+          ],
+          "hand_mount_position_m": [
+            0,
+            0,
+            0.015
+          ],
+          "hand_mount_quaternion_wxyz": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "tip_radius_m": 0,
+          "fingertip_tool": false,
+          "self_collisions": true,
+          "controller": {
+            "trajectory_hz": 30,
+            "ik_damping": 0.002,
+            "position_error_clip_m": 0.015,
+            "rotation_error_clip_rad": 0.15,
+            "joint_step_clip_rad": 0.005
+          },
+          "drives": {
+            "arm_stiffness": 10000,
+            "arm_damping": 150,
+            "arm_max_force": [
+              87,
+              87,
+              87,
+              87,
+              12,
+              12,
+              12
+            ],
+            "hand_stiffness": 0.872664626,
+            "hand_damping": 0.006981317,
+            "hand_max_force": 1
+          },
+          "id": "franka_inspire_right",
+          "backend": "franka_inspire",
+          "reset_arm_rad": [
+            -1.009840660774453,
+            -1.2181311234787644,
+            -0.3356550769014826,
+            -2.944183176698782,
+            -2.185773494971367,
+            2.6214124611782426,
+            -1.2326116996478111
+          ],
+          "palm_anchor_local_m": [
+            0,
+            0,
+            0.085
+          ],
+          "palm_forward_local": [
+            0,
+            0,
+            1
+          ],
+          "palm_normal_local": [
+            1,
+            0,
+            0
+          ],
+          "hand_side": "right",
+          "hand_usd_path": "assets/robots/InspireHand/right.usda",
+          "hand_metadata_path": "assets/robots/InspireHand/right.json",
+          "hand_root_body": "base",
+          "hand_mount_local_m": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hand_joint_names": [
+            "thumb_proximal_yaw_joint",
+            "thumb_proximal_pitch_joint",
+            "index_proximal_joint",
+            "middle_proximal_joint",
+            "ring_proximal_joint",
+            "pinky_proximal_joint"
+          ],
+          "all_hand_joint_names": [
+            "thumb_proximal_yaw_joint",
+            "thumb_proximal_pitch_joint",
+            "thumb_intermediate_joint",
+            "thumb_distal_joint",
+            "index_proximal_joint",
+            "index_intermediate_joint",
+            "middle_proximal_joint",
+            "middle_intermediate_joint",
+            "ring_proximal_joint",
+            "ring_intermediate_joint",
+            "pinky_proximal_joint",
+            "pinky_intermediate_joint"
+          ],
+          "mimic_joints": {
+            "thumb_intermediate_joint": {
+              "joint": "thumb_proximal_pitch_joint",
+              "multiplier": 1.334,
+              "offset": 0.0
+            },
+            "thumb_distal_joint": {
+              "joint": "thumb_proximal_pitch_joint",
+              "multiplier": 0.667,
+              "offset": 0.0
+            },
+            "index_intermediate_joint": {
+              "joint": "index_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            },
+            "middle_intermediate_joint": {
+              "joint": "middle_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            },
+            "ring_intermediate_joint": {
+              "joint": "ring_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            },
+            "pinky_intermediate_joint": {
+              "joint": "pinky_proximal_joint",
+              "multiplier": 1.06399,
+              "offset": -0.04545
+            }
+          },
+          "reset_hand_rad": [
+            1.2,
+            0.12,
+            0.12,
+            0.12,
+            0.12,
+            0.12
+          ],
+          "tip_body_name": "index_intermediate",
+          "tip_local_m": [
+            -0.0008000000000000004,
+            0.04500000000000001,
+            -0.005000000000000001
+          ]
+        }
+      }
+    },
+    "scene": {
+      "schema_version": 1,
+      "id": "dual_arm_desk",
+      "physics_hz": 480,
+      "render_hz": 60,
+      "settle_s": 0.5,
+      "mouse_batch_s": 0.05,
+      "table_size_m": [
+        1.2,
+        0.9,
+        0.03
+      ],
+      "table_material": {
+        "static_friction": 0.5,
+        "dynamic_friction": 0.4,
+        "restitution": 0.0
+      },
+      "eye_camera": {
+        "position_m": [
+          0.0,
+          -0.55,
+          0.33
+        ],
+        "look_at_m": [
+          0.0,
+          0.16,
+          0.33
+        ],
+        "resolution": [
+          3840,
+          2560
+        ],
+        "focal_length_mm": 12.787305576715296,
+        "role": "workstation",
+        "vertical_aperture_offset_mm": -2.671295141994048
+      },
+      "scene_camera": {
+        "position_m": [
+          0.85,
+          -1.15,
+          0.85
+        ],
+        "look_at_m": [
+          0.0,
+          -0.12,
+          0.25
+        ]
+      },
+      "top_camera": {
+        "enabled": true,
+        "role": "manipulation",
+        "position_m": [
+          0.07,
+          -0.16,
+          1.3
+        ],
+        "look_at_m": [
+          0.07,
+          -0.16,
+          0.02
+        ],
+        "resolution": [
+          2560,
+          1920
+        ],
+        "focal_length_mm": 16
+      }
+    },
+    "assets": {
+      "keyboard": {
+        "schema_version": 1,
+        "id": "ansi104_compact",
+        "usd_path": "assets/keyboard/keyboard.usdz",
+        "metadata_path": "assets/keyboard/keyboard.json",
+        "position_m": [
+          0,
+          -0.03,
+          0
+        ],
+        "device": {
+          "press_m": 0.002,
+          "release_m": 0.001,
+          "debounce_s": 0.008
+        }
+      },
+      "mouse": {
+        "schema_version": 1,
+        "id": "wireless_mouse_compact",
+        "usd_path": "assets/mouse/mouse.usdz",
+        "metadata_path": "assets/mouse/mouse.json",
+        "position_m": [
+          0.31,
+          -0.045,
+          0
+        ],
+        "device": {
+          "dpi": 800,
+          "tracking_height_m": 0.003,
+          "max_tilt_deg": 25,
+          "press_m": 0.00055,
+          "release_m": 0.00025,
+          "debounce_s": 0.008,
+          "detents_per_turn": 24,
+          "detent_torque_Nm": 4e-05
+        }
+      },
+      "monitor": {
+        "schema_version": 1,
+        "id": "desk36_compact",
+        "panel_width_m": 0.7965,
+        "panel_height_m": 0.448,
+        "panel_y_m": 0.16,
+        "panel_center_z_m": 0.33
+      }
+    }
+  }
+}

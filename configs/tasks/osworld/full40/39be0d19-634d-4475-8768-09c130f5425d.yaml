@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_39be0d19-634d-4475-8768-09c130f5425d
+instruction: "In the \"Features\" slide, insert a table with 5 rows and 2 columns."
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_impress/39be0d19-634d-4475-8768-09c130f5425d.json
+parameters: {}
+success: osworld

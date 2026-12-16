@@ -1,0 +1,171 @@
+{
+  "root_prim": "/Mouse",
+  "units": {
+    "usd": "m",
+    "cad": "mm",
+    "mass": "kg"
+  },
+  "parameter_source": "uncalibrated_prototype",
+  "physics_validation": "not_simulated",
+  "parameters": {
+    "body_mass_kg": 0.08,
+    "button_mass_kg": 0.006,
+    "carrier_mass_kg": 0.004,
+    "wheel_mass_kg": 0.006,
+    "button_travel_m": 0.001,
+    "middle_travel_m": 0.001,
+    "button_stiffness_N_m": 600.0,
+    "middle_stiffness_N_m": 1000.0,
+    "damping_ratio": 0.8,
+    "return_force_N": 2.0,
+    "wheel_radius_mm": 8.0,
+    "wheel_width_mm": 8.0,
+    "wheel_center_mm": [
+      0.0,
+      18.0,
+      26.0
+    ],
+    "wheel_detents_per_turn": 24,
+    "wheel_detent_torque_Nm": 4e-05,
+    "wheel_damping_Nm_s_rad": 2e-06,
+    "feet_static_friction": 0.16,
+    "feet_dynamic_friction": 0.12,
+    "contact_offset_m": 0.0001,
+    "dpi": 800.0,
+    "sensor_position_m": [
+      0.0,
+      -0.008,
+      0.001
+    ],
+    "sensor_tracking_height_m": 0.003,
+    "tessellation_mm": 0.15
+  },
+  "mass_kg": 0.10200000000000002,
+  "body_motion": "free_6dof",
+  "parts": {
+    "Body": {
+      "body_path": "/Mouse/Body",
+      "position_m": [
+        0,
+        0,
+        0
+      ],
+      "mass_kg": 0.08,
+      "mesh_volume_m3": 0.00012535219048120407,
+      "mesh_bounds_m": [
+        [
+          -0.03293825630144569,
+          -0.05497781505635849,
+          0.0008
+        ],
+        [
+          0.03294924169982197,
+          0.055279112693450004,
+          0.037
+        ]
+      ]
+    },
+    "LeftButton": {
+      "body_path": "/Mouse/LeftButton",
+      "position_m": [
+        0,
+        0,
+        0
+      ],
+      "mass_kg": 0.006,
+      "mesh_volume_m3": 8.638224607664193e-06,
+      "mesh_bounds_m": [
+        [
+          -0.031647721428947194,
+          0.006,
+          0.016
+        ],
+        [
+          -0.0011999999999999958,
+          0.05157626811057004,
+          0.03441393308043221
+        ]
+      ]
+    },
+    "RightButton": {
+      "body_path": "/Mouse/RightButton",
+      "position_m": [
+        0,
+        0,
+        0
+      ],
+      "mass_kg": 0.006,
+      "mesh_volume_m3": 8.6416627495835e-06,
+      "mesh_bounds_m": [
+        [
+          0.0011999999999999992,
+          0.006,
+          0.016
+        ],
+        [
+          0.03164772142894724,
+          0.0515762681105699,
+          0.034413933080432176
+        ]
+      ]
+    },
+    "WheelCarrier": {
+      "body_path": "/Mouse/WheelCarrier",
+      "position_m": [
+        0,
+        0.018,
+        0.016
+      ],
+      "mass_kg": 0.004,
+      "mesh_volume_m3": 3.780000000000001e-07,
+      "mesh_bounds_m": [
+        [
+          -0.0045000000000000005,
+          -0.007,
+          -0.0015
+        ],
+        [
+          0.0045000000000000005,
+          0.007,
+          0.0015
+        ]
+      ]
+    },
+    "Wheel": {
+      "body_path": "/Mouse/Wheel",
+      "position_m": [
+        0.0,
+        0.018000000000000002,
+        0.026000000000000002
+      ],
+      "mass_kg": 0.006,
+      "mesh_volume_m3": 1.6351164451143286e-06,
+      "mesh_bounds_m": [
+        [
+          -0.004000000000000002,
+          -0.0082,
+          -0.0082
+        ],
+        [
+          0.004000000000000001,
+          0.0082,
+          0.0082
+        ]
+      ]
+    }
+  },
+  "buttons": {
+    "left": "/Mouse/Joints/LeftButtonPress",
+    "right": "/Mouse/Joints/RightButtonPress",
+    "middle": "/Mouse/Joints/WheelCarrierPress"
+  },
+  "wheel_joint": "/Mouse/Joints/WheelSpin",
+  "wheel_axis": "X",
+  "sensor_path": "/Mouse/Body/SensorFrame",
+  "simplifications": [
+    "solid_shell_mass_override",
+    "vertical_button_guides",
+    "no_cable",
+    "detent_torque_requires_runtime"
+  ]
+}

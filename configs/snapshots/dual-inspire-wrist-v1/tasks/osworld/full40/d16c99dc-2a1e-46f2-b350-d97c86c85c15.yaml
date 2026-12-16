@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_d16c99dc-2a1e-46f2-b350-d97c86c85c15
+instruction: "Could you assist me with resizing the dog layer of an image? I need to adjust the height to 512 pixels while maintaining the original aspect ratio?"
+osworld_task_path: OSWorld/evaluation_examples/examples/gimp/d16c99dc-2a1e-46f2-b350-d97c86c85c15.json
+parameters: {}
+success: osworld

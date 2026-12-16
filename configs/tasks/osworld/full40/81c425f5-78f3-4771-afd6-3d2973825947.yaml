@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_81c425f5-78f3-4771-afd6-3d2973825947
+instruction: "Can you assist me in transferring the data from LibreOffice Calc in the current sheet to a LibreOffice Writer table while preserving the original format as in calc file? Save the document as \"price.docx\" on the desktop."
+osworld_task_path: OSWorld/evaluation_examples/examples/multi_apps/81c425f5-78f3-4771-afd6-3d2973825947.json
+parameters: {}
+success: osworld

@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_66399b0d-8fda-4618-95c4-bfc6191617e9
+instruction: "Could you help me insert a 7(columns)*5(rows) empty table at the point of cursor?"
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_writer/66399b0d-8fda-4618-95c4-bfc6191617e9.json
+parameters: {}
+success: osworld

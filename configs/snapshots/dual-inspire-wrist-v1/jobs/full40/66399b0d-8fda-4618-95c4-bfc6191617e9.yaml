@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/libreoffice_writer.yaml
+id: full40_66399b0d-8fda-4618-95c4-bfc6191617e9
+task: tasks/osworld/full40/66399b0d-8fda-4618-95c4-bfc6191617e9.yaml

@@ -1,0 +1,6 @@
+schema_version: 1
+id: disabled
+enabled: false
+screen_size:
+- 1920
+- 1080

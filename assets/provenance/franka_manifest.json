@@ -1,0 +1,70 @@
+{
+  "isaac_version": "4.1",
+  "sources": {
+    "Franka/franka.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/franka.usd",
+      "sha256": "2bfd004928d4157ca2fdca3e79bcfb913b4008eef3ec16f839ad89314141976b",
+      "bytes": 79629
+    },
+    "Franka/Props/panda_rightfinger.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_rightfinger.usd",
+      "sha256": "63d6c4e54e8399e91d72d9be7b5a915a430d100571fb05705294053f64401697",
+      "bytes": 69484
+    },
+    "Franka/Materials/Materials.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Materials/Materials.usd",
+      "sha256": "163ad21137370dfa8f8fda6337fa5a84aab3b7dbcdd134c91792239272c33691",
+      "bytes": 4696
+    },
+    "Franka/Props/panda_link7.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link7.usd",
+      "sha256": "5815c3f1e55c8ef397b1b652f1dfcb03c56cc0d5ec1058caed4ccd52ac54e00d",
+      "bytes": 1255317
+    },
+    "Franka/Props/panda_link6.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link6.usd",
+      "sha256": "c994cdb6f5b00e704e708ce929b48e57abaea7817b1e0065ef0cd11dbd854afc",
+      "bytes": 2273293
+    },
+    "Franka/Props/panda_link5.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link5.usd",
+      "sha256": "19143c5e88afedb5186bebe378097018b3bb2ae29394601f34701604ca5cc46a",
+      "bytes": 779669
+    },
+    "Franka/Props/panda_link4.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link4.usd",
+      "sha256": "e58096b8bf42e980e169b5b231c384147efd67050dd6e2f4a8e4978b8183deb9",
+      "bytes": 868321
+    },
+    "Franka/Props/panda_link3.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link3.usd",
+      "sha256": "926e1eca5e0f315188e433053d528b626e6205466d5e87ea4f26589a0c25b2b0",
+      "bytes": 868319
+    },
+    "Franka/Props/panda_link2.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link2.usd",
+      "sha256": "53a45d9c505151bbc789e0649dd1d7f9f7b4a5791e43a5128427baf71ebb83ce",
+      "bytes": 502446
+    },
+    "Franka/Props/panda_link1.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link1.usd",
+      "sha256": "2774a399b6d2e8d68af7761b0a4b0c5674544d5b03e7d4a256be0a9cd6165e56",
+      "bytes": 502455
+    },
+    "Franka/Props/panda_link0.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_link0.usd",
+      "sha256": "b5d768dcb73fe2d3970604e12328d0086a404d147ac1a242106e0a1d3985ca18",
+      "bytes": 2154800
+    },
+    "Franka/Props/panda_leftfinger.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_leftfinger.usd",
+      "sha256": "8399b96d7d0174ec683268f7a93c7ac2082cf1430d56a1c639299cf76c9d186e",
+      "bytes": 69474
+    },
+    "Franka/Props/panda_hand.usd": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/4.1/Isaac/Robots/Franka/Props/panda_hand.usd",
+      "sha256": "5804fcf4755239d43583b6b480510d5aa32aab30a3aa44d2901a2322b307cdf9",
+      "bytes": 687843
+    }
+  }
+}

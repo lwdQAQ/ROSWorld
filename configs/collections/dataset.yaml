@@ -1,0 +1,13 @@
+schema_version: 1
+id: dataset
+fps: 30
+action_space: joint_position_targets
+cameras:
+- eye
+export_cameras:
+- eye
+record_audit_video: false
+screen_refresh_hz: 4
+max_screen_refresh_failures: 3
+export: raw
+keep_failures: false

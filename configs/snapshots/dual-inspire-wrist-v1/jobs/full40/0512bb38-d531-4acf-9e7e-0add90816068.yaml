@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/vs_code.yaml
+id: full40_0512bb38-d531-4acf-9e7e-0add90816068
+task: tasks/osworld/full40/0512bb38-d531-4acf-9e7e-0add90816068.yaml

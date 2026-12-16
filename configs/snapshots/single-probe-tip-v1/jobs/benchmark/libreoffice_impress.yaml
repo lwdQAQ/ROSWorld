@@ -1,0 +1,20 @@
+schema_version: 1
+assets:
+  keyboard: assets/keyboards/ansi104_compact.yaml
+  mouse: assets/mice/wireless_compact.yaml
+  monitor: assets/monitors/desk36_compact.yaml
+robot: robots/franka_probe.yaml
+scene: scenes/probe_desk.yaml
+skills: {}
+vm: vm/osworld_docker.yaml
+collection: collections/rosworld_benchmark.yaml
+planner: planners/motor_policy.yaml
+runtime:
+  isaac_python: python.sh
+  timeout_s: 3600
+batch:
+  episodes: 1
+  seed: 42
+  continue_on_error: true
+id: rosworld_libreoffice_impress
+task: tasks/osworld/stage1/libreoffice_impress.yaml

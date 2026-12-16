@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_0e47de2a-32e0-456c-a366-8c607ef7a9d2
+instruction: "Add page number for every page at the bottom left"
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2.json
+parameters: {}
+success: osworld

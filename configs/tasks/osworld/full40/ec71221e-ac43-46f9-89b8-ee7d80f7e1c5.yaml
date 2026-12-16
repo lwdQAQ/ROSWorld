@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_ec71221e-ac43-46f9-89b8-ee7d80f7e1c5
+instruction: "Please help me increase the indent of line 2 to line 10 by one tab."
+osworld_task_path: OSWorld/evaluation_examples/examples/vs_code/ec71221e-ac43-46f9-89b8-ee7d80f7e1c5.json
+parameters: {}
+success: osworld

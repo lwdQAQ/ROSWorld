@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/chrome.yaml
+id: full40_2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3
+task: tasks/osworld/full40/2ae9ba84-3a0d-4d4c-8338-3a1478dc5fe3.yaml

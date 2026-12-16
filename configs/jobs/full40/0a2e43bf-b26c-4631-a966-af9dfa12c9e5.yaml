@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/libreoffice_calc.yaml
+id: full40_0a2e43bf-b26c-4631-a966-af9dfa12c9e5
+task: tasks/osworld/full40/0a2e43bf-b26c-4631-a966-af9dfa12c9e5.yaml

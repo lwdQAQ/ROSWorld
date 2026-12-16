@@ -1,0 +1,17 @@
+schema_version: 1
+id: osworld_docker
+enabled: true
+input_timing: completed_gesture
+timing_quality:
+  absolute_error_s: 0.05
+  relative_error: 0.2
+  absolute_error_policy: warn
+  relative_error_policy: warn
+provider: docker
+image_path: OSWorld/docker_vm_data/Ubuntu.qcow2
+screen_size:
+- 1920
+- 1080
+initial_pointer:
+- 960
+- 540

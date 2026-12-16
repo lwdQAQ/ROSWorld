@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_e0df059f-28a6-4169-924f-b9623e7184cc
+instruction: "I have a directory named \"todo_list_Jan_1\". Can you help me change its name into \"todo_list_Jan_2\"?"
+osworld_task_path: OSWorld/evaluation_examples/examples/os/e0df059f-28a6-4169-924f-b9623e7184cc.json
+parameters: {}
+success: osworld

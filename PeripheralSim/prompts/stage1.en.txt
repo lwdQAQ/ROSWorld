@@ -1,0 +1,2 @@
+
+Stage 1 task set: success is determined by the official OSWorld task evaluator. Multiple physical keys may be touched or held together; input-pattern diagnostics do not invalidate task completion. All device input must still result from robot physical interaction. Release keys/buttons physically as needed.

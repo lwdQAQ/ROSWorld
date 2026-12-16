@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/os.yaml
+id: full40_e0df059f-28a6-4169-924f-b9623e7184cc
+task: tasks/osworld/full40/e0df059f-28a6-4169-924f-b9623e7184cc.yaml

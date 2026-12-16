@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_9b7bc335-06b5-4cd3-9119-1a649c478509
+instruction: "Set up to forward every email received by anonym-x2024@outlook.com in the future to anonym-x2024@gmail.com. Please don't touch the online account. Just locally in the Thunderbird!"
+osworld_task_path: OSWorld/evaluation_examples/examples/thunderbird/9b7bc335-06b5-4cd3-9119-1a649c478509.json
+parameters: {}
+success: osworld

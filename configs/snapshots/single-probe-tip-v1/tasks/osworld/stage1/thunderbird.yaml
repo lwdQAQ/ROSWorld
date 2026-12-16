@@ -1,0 +1,6 @@
+schema_version: 1
+id: stage1_thunderbird
+instruction: 'Create two local folders in Thunderbird for me: COMPANY and UNIVERSITY.'
+osworld_task_path: OSWorld/evaluation_examples/examples/thunderbird/a10b69e1-6034-4a2b-93e1-571d45194f75.json
+parameters: {}
+success: osworld

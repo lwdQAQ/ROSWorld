@@ -1,0 +1,4 @@
+schema_version: 1
+extends: jobs/benchmark/gimp.yaml
+id: full40_734d6579-c07d-47a8-9ae2-13339795476b
+task: tasks/osworld/full40/734d6579-c07d-47a8-9ae2-13339795476b.yaml

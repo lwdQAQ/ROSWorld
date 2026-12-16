@@ -1,0 +1,15 @@
+schema_version: 1
+id: rosworld_benchmark
+fps: 30
+action_space: joint_position_targets
+cameras:
+- eye
+- top
+export_cameras:
+- eye
+record_audit_video: true
+screen_refresh_hz: 4
+max_screen_refresh_failures: 3
+export: raw
+repo_id: ros-world/peripheral-experts
+keep_failures: true

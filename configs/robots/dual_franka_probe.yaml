@@ -1,0 +1,6 @@
+schema_version: 1
+id: dual_franka_probe
+backend: dual_franka
+arms:
+  left: robots/franka_probe_left.yaml
+  right: robots/franka_probe_right.yaml

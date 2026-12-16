@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_3ce045a0-877b-42aa-8d2c-b4a863336ab8
+instruction: "My glasses are broken, and I'm having trouble seeing small things clearly. Could you help me enlarge the text on my screen so it's easier to read?"
+osworld_task_path: OSWorld/evaluation_examples/examples/os/3ce045a0-877b-42aa-8d2c-b4a863336ab8.json
+parameters: {}
+success: osworld

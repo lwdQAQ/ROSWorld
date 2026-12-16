@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_734d6579-c07d-47a8-9ae2-13339795476b
+instruction: "Could you fill the background layer with green color, leaving the object layer as is?"
+osworld_task_path: OSWorld/evaluation_examples/examples/gimp/734d6579-c07d-47a8-9ae2-13339795476b.json
+parameters: {}
+success: osworld

@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_1954cced-e748-45c4-9c26-9855b97fbc5e
+instruction: "Create a Pivot Table in a new sheet (Sheet2) to count how many times each \"Invoice No.\" appears."
+osworld_task_path: OSWorld/evaluation_examples/examples/libreoffice_calc/1954cced-e748-45c4-9c26-9855b97fbc5e.json
+parameters: {}
+success: osworld

@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_fba2c100-79e8-42df-ae74-b592418d54f4
+instruction: "Snap a photo of the current video scene, save it as 'interstellar.png', and put it on the Desktop, please."
+osworld_task_path: OSWorld/evaluation_examples/examples/vlc/fba2c100-79e8-42df-ae74-b592418d54f4.json
+parameters: {}
+success: osworld

@@ -1,0 +1,5 @@
+{
+  "repository": "https://github.com/xlang-ai/OSWorld",
+  "commit": "b138d348256078fa634fc3b73567a7337c793e6b",
+  "distribution": "Runtime subset with local input/capture/recovery patches; official selected task JSON and evaluator modules copied unchanged."
+}

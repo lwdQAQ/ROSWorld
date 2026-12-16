@@ -1,0 +1,6 @@
+schema_version: 1
+id: full40_8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89
+instruction: "Help me modify the folder used to store my recordings to Desktop"
+osworld_task_path: OSWorld/evaluation_examples/examples/vlc/8ba5ae7a-5ae5-4eab-9fcc-5dd4fe3abf89.json
+parameters: {}
+success: osworld
