@@ -6,6 +6,10 @@ position_m:
 - 0
 - -0.03
 - 0
+# Optional quasi-static force at press_m in newtons. Omit to retain the
+# original asset drives (required for historical paper snapshots).
+# buttons:
+#   operating_force_N: 0.45
 device:
   press_m: 0.002
   release_m: 0.001

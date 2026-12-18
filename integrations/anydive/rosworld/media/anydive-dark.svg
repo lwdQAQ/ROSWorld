@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1 -2 443 98" width="886" height="196" role="img">
+  <title>AnyDive</title>
+  <rect width="92" height="92" rx="22" fill="#3454F5"/>
+  <g fill="#fff">
+    <ellipse cx="43.4" cy="29.9" rx="32.8" ry="5.2" transform="rotate(-30 43.4 29.9)"/>
+    <ellipse cx="52.1" cy="44.9" rx="20.4" ry="7.2" transform="rotate(-30 52.1 44.9)"/>
+    <circle cx="64.9" cy="66.9" r="12.55"/>
+  </g>
+  <g fill="#F0F6FC" transform="translate(109 14)" fill-rule="evenodd">
+    <path d="M0 60 23 1H38L61 60H47L42.6 48H18L13.6 60ZM22 37H38.7L30.4 14Z"/>
+    <path d="M65 60V16H77V22C80 17 85 15 91 15C102 15 108 22 108 34V60H95V36C95 29.5 92 26 87 26S78 30 78 37V60Z"/>
+    <path d="M111 16H125L135 45 145 16H158L140 63C136 74 131 79 120 79H114V68H119Q126 68 128 60Z"/>
+    <path d="M162 1H183C202 1 213 12 213 30.5S202 60 183 60H162ZM175 12V49H182C194 49 200 42 200 30.5S194 12 182 12Z"/>
+    <g transform="translate(10 0)">
+    <circle cx="218" cy="4" r="7"/>
+    <path d="M211.5 16H224.5V60H211.5ZM228 16H242L252 46 262 16H276L259 60H245Z"/>
+    <path d="M320 41H288C289 48 293 51 299.5 51Q307 51 312 45.5L319 52.5Q312 61 299 61C285 61 275.5 52 275.5 38S285 15 298 15C313 15 321.5 25.5 320 41ZM288 33H307.6Q306.4 24.6 298 24.6Q290 24.6 288 33Z"/>
+    </g>
+  </g>
+</svg>

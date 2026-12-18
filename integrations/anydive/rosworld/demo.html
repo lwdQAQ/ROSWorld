@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-message="ROSWorld · Live robot control">ROSWorld · Live robot control</title>
+<link rel="icon" type="image/svg+xml" href="/anydive-icon.svg">
+<style>
+:root {color-scheme:dark;--bg:#101220;--panel:#191c30;--inset:#131629;--line:#333950;--text:#f7f3ed;--muted:#adb4cd;--mint:#93efd3;--blue:#b5beff;--amber:#ffd090;--red:#ffaaa5;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}
+* {box-sizing:border-box}
+body {margin:0 auto;max-width:1680px;padding:1.2rem clamp(.8rem,2.5vw,2.5rem);background:radial-gradient(ellipse at 16% 0%,#2d2849,transparent 54%),radial-gradient(ellipse at 94% 10%,#182f3b,transparent 45%),var(--bg);color:var(--text);font:15px/1.45 system-ui,sans-serif}
+h1,h2,p,figure,ol {margin:0} h1 {font-size:clamp(1.35rem,2.8vw,2.15rem);letter-spacing:-.035em} h2 {font-size:.97rem}
+header,.bar,.metrics,form,.tabs {display:flex;align-items:center;gap:.65rem;flex-wrap:wrap}
+header,.bar {justify-content:space-between} header {margin-bottom:1rem}
+.brand {display:flex;align-items:center;gap:clamp(.65rem,1.2vw,1rem);min-width:0}
+.brand-logo {display:block;width:clamp(6rem,10vw,9rem);height:auto;flex:none}
+.brand-title {border-left:1px solid var(--line);padding-left:clamp(.65rem,1.2vw,1rem)}
+.eyebrow,.metric dt {color:var(--muted);font:600 .72rem/1.35 var(--mono);letter-spacing:.075em;text-transform:uppercase}
+.metrics {margin:0} .metric {padding:.38rem .7rem;border-left:1px solid var(--line)} .metric dd {margin:.2rem 0 0;color:var(--mint);font:.86rem var(--mono);overflow-wrap:anywhere}
+main {display:grid;grid-template-columns:minmax(0,2.45fr) minmax(290px,1fr);gap:.85rem;align-items:start}
+.panel {background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;min-width:0;box-shadow:0 14px 36px #08091038}
+.bar {padding:.65rem .9rem;border-bottom:1px solid var(--line)}
+.screen {position:relative;overflow:hidden;aspect-ratio:var(--grid-ratio,3 / 2);background:var(--bg)}
+.screen img {display:block;width:100%;height:auto}
+.screen[data-view]:not([data-view="grid"]) img[src] {width:200%}
+.screen[data-view="tool"] img[src] {transform:translateY(-50%)}
+.screen .camera-chip {position:absolute;bottom:.68rem;left:.68rem;padding:.32rem .56rem;border-radius:5px;background:#101220ef;color:var(--text);font:.73rem var(--mono)}
+.camera-chip[hidden] {display:none}
+#goal[data-active] {font-size:1.12rem;line-height:1.35}
+#task-panel {background:linear-gradient(155deg,#24253d,var(--panel) 62%)}
+#axes {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem;margin:.4rem 0 0}
+#axes[hidden] {display:none}
+#axes div {background:var(--inset);border:1px solid var(--line);border-radius:7px;padding:.38rem .46rem}
+#axes dt {color:var(--muted);font:.67rem var(--mono)}
+#axes dd {margin:.2rem 0 0;color:var(--amber);font:.82rem var(--mono);overflow-wrap:anywhere}
+#camera-wait {position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);background:var(--bg)} #camera-wait[hidden] {display:none}
+figcaption {padding:.55rem .9rem;color:var(--muted);font:.77rem var(--mono)}
+aside {display:grid;gap:.85rem}
+.readout {padding:.72rem .9rem;min-width:0} .readout + .readout {border-top:1px solid var(--line)} .readout p:last-child {margin-top:.28rem;overflow-wrap:anywhere}
+#goal {font-weight:600;white-space:pre-wrap;max-height:6rem;overflow:auto}
+#action {font:.8rem/1.45 var(--mono);color:var(--blue);white-space:pre-wrap;max-height:5.2rem;overflow:auto}
+#state {display:inline-flex;align-items:center;gap:.45rem;color:var(--muted);font-size:.76rem;overflow-wrap:anywhere}
+#state::before {content:"";width:.48rem;height:.48rem;flex:none;border-radius:50%;background:currentColor}
+#state[data-mode="ready"] {color:var(--mint)} #state[data-mode="working"] {color:var(--amber)}
+#state[data-mode="offline"] {color:var(--red)}
+#monitor {min-width:0;display:grid;gap:.85rem} #monitor #controls-panel {margin:0}
+.metric dd {font-variant-numeric:tabular-nums}
+#messages {height:clamp(9rem,24vh,18rem);overflow:auto;padding:.65rem .9rem;scrollbar-color:#53677c transparent}
+article {--event:var(--muted);padding:.42rem .6rem;border-left:2px solid var(--event);background:var(--inset);margin-bottom:.42rem;overflow-wrap:anywhere;white-space:pre-wrap;font-size:.81rem}
+article:last-child {margin-bottom:0} article small {display:block;color:var(--event);font:.73rem/1.5 var(--mono);margin-bottom:.15rem}
+.user {--event:var(--blue)} .model {--event:var(--amber)} .receipt {--event:var(--mint)} .error {--event:var(--red)}
+.hint,#speech,#empty,.subtle {color:var(--muted);font-size:.8rem}
+#controls-panel,.activity {margin-top:.85rem}
+form {padding:.7rem .9rem .35rem} #speech {padding:0 .9rem .7rem;overflow-wrap:anywhere}
+input,button,select {font:inherit;padding:.6rem .72rem;border-radius:7px;border:1px solid #465071;background:#222743;color:inherit}
+input {flex:1 1 18rem;min-width:0;background:var(--inset)} input::placeholder {color:var(--muted)}
+button {cursor:pointer} button:hover:not(:disabled) {border-color:var(--blue);background:#303858} button:disabled {opacity:.5;cursor:default}
+button[type=submit] {background:var(--mint);border-color:var(--mint);color:var(--bg);font-weight:700} button[type=submit]:hover {background:#b4f8e3;color:var(--bg)}
+button:focus-visible,select:focus-visible,input:focus-visible {outline:2px solid var(--blue);outline-offset:2px}
+.tabs button,#clear {font-size:.76rem;padding:.33rem .57rem} .tabs button[aria-pressed="true"] {border-color:var(--mint);color:var(--mint)}
+#stop {color:var(--red);border-color:#a85858;background:#382326;font-weight:650}
+#activity-body {padding:.65rem .9rem}
+#tracks-scroll {overflow-x:auto;scrollbar-color:#53677c transparent}
+#tracks {min-width:535px;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:.22rem .65rem;align-items:center}
+#tracks[hidden] {display:none}
+.track-name {color:var(--muted);font-size:.75rem}
+.track {position:relative;height:1.65rem;margin:0 .72rem;background:repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),var(--line) calc(25% - 1px) 25%),linear-gradient(transparent 48%,var(--line) 48% 54%,transparent 54%);border-left:1px solid var(--line)}
+.track button {position:absolute;left:var(--offset);top:50%;transform:translate(-50%,-50%);border:1px solid var(--event);background:var(--inset);color:var(--event);font:.72rem var(--mono);padding:0;min-width:1.45rem;height:1.45rem;border-radius:50%}
+.track button:hover,.track button[aria-expanded="true"] {background:var(--event);color:var(--bg)}
+.track .system {--event:var(--blue)}
+.track .interruption {--event:var(--red)}
+#track-range {grid-column:2;display:flex;justify-content:space-between;margin:0 .72rem;color:var(--muted);font:.68rem var(--mono)}
+.interruption-key {color:var(--red);font-size:.75rem}
+.interruption-key::before {content:"●";margin-right:.35rem}
+#activity-detail {margin-top:.55rem;max-height:10rem;overflow:auto}
+#activity-detail:empty {display:none}
+@media(max-width:900px) {main {grid-template-columns:1fr} #messages {height:11rem}}
+@media(max-width:540px) {
+  header {align-items:flex-start}
+  .metrics {order:1;width:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.45rem}
+  .metric {padding:.32rem .52rem}
+  .metric dt {font-size:.66rem}
+  .metric dd {font-size:.75rem}
+  input {flex-basis:100%}
+}
+</style>
+<header>
+  <div class="brand">
+    <img class="brand-logo" src="/anydive-dark.svg" alt="AnyDive" width="886" height="196">
+    <div class="brand-title"><p class="eyebrow">ROSWorld</p><h1 data-message="Live robot control">Live robot control</h1></div>
+  </div>
+  <dl class="metrics">
+    <div class="metric"><dt data-message="Decision model">Decision model</dt><dd id="model-name">—</dd></div>
+    <div class="metric"><dt data-message="Observed frame rate">Observed frame rate</dt><dd id="frame-rate">—</dd></div>
+    <div class="metric"><dt data-message="Last model request">Last model request</dt><dd id="model-latency">—</dd></div>
+    <div class="metric"><dt data-message="Requests during motion">Requests during motion</dt><dd id="motion-requests">—</dd></div>
+  </dl>
+  <select id="locale" aria-label="Interface language">
+    <option value="en" lang="en">English</option><option value="zh-CN" lang="zh-CN">中文</option>
+  </select>
+</header>
+<main>
+  <div id="monitor"><figure class="panel">
+    <div class="bar"><h2 id="robot-name" data-message="Live cameras">Live cameras</h2>
+      <div class="tabs" role="group" aria-label="Camera layout">
+        <button id="grid-view" type="button" data-view="grid" aria-pressed="true" data-message="Four views">Four views</button>
+        <button id="workspace-view" type="button" data-view="workspace" aria-pressed="false" data-message="Workspace">Workspace</button>
+        <button id="tool-view" type="button" data-view="tool" aria-pressed="false" data-message="Arm close-up">Arm close-up</button>
+      </div>
+    </div>
+    <div class="screen" id="camera-screen">
+      <img id="eye" alt="Four synchronized views">
+      <span class="camera-chip" id="camera-chip" hidden></span>
+      <p id="camera-wait" data-message="Waiting for simulation…">Waiting for simulation…</p>
+    </div>
+    <figcaption id="views" data-message="Four synchronized views">Four synchronized views</figcaption>
+  </figure>
+<section class="panel" id="controls-panel" aria-label="Robot controls">
+  <form id="controls">
+    <input id="instruction" autocomplete="off" placeholder="Try “Close the current window”" aria-label="Robot instruction">
+    <button type="submit" data-message="Send">Send</button>
+    <button type="button" id="microphone" data-message="Start voice" disabled>Start voice</button>
+    <select id="language" aria-label="Speech recognition language" hidden><option value="en-US">English</option><option value="zh-CN">普通话</option></select>
+    <button type="button" id="reset" title="Pause and reset the robot, keyboard and mouse. Keep desktop windows open." data-message="Reset devices">Reset devices</button>
+    <button type="button" id="stop" data-message="Stop motion">Stop motion</button>
+  </form>
+  <p id="speech" role="status" data-message="Connecting to voice service…">Connecting to voice service…</p>
+</section>
+  </div>
+  <aside>
+    <section class="panel" id="task-panel">
+      <div class="bar"><h2 data-message="Current task">Current task</h2><p id="state" role="status" data-message="Waiting for simulation…">Waiting for simulation…</p></div>
+      <div class="readout"><p class="eyebrow" data-message="Instruction">Instruction</p><p id="goal" data-message="No active instruction">No active instruction</p></div>
+      <div class="readout"><p class="eyebrow" data-message="Latest model action">Latest model action</p><p id="action" data-message="No action yet">No action yet</p>
+        <dl id="axes" hidden>
+          <div><dt>X</dt><dd>—</dd></div><div><dt>Y</dt><dd>—</dd></div><div><dt>Z</dt><dd>—</dd></div>
+        </dl>
+      </div>
+      <div class="readout"><p class="eyebrow" data-message="Latest result">Latest result</p><p id="result" data-message="No result yet">No result yet</p></div>
+    </section>
+    <section class="panel">
+      <div class="bar"><h2 data-message="Session history">Session history</h2><button id="clear" type="button" title="Stop the task and voice input, then clear history and model context" data-message="Clear context">Clear context</button></div>
+      <div id="messages" role="log" aria-live="polite"><p id="empty" data-message="Instructions, actions and results appear here.">Instructions, actions and results appear here.</p></div>
+    </section>
+  </aside>
+</main>
+<section class="panel activity">
+  <div class="bar"><h2 data-message="Session timeline">Session timeline</h2><p class="subtle" data-message="Seconds before latest event · China time">Seconds before latest event · China time</p><span class="interruption-key" data-message="Interruption">Interruption</span></div>
+  <div id="activity-body">
+    <p id="activity-empty" class="subtle" data-message="No session events yet">No session events yet</p>
+    <div id="tracks-scroll"><div id="tracks" hidden>
+      <span class="track-name" data-message="Instructions & stops">Instructions &amp; stops</span><div class="track" id="input-track"></div>
+      <span class="track-name" data-message="Model actions">Model actions</span><div class="track" id="model-track"></div>
+      <span class="track-name" data-message="Results">Results</span><div class="track" id="result-track"></div>
+      <div id="track-range"><span>−45 s</span><span>0 s</span></div>
+    </div></div>
+    <div id="activity-detail"></div>
+  </div>
+</section>
+<script type="module">
+import { display, locale, localize, t } from '/i18n.js';
+let eye = document.querySelector('#eye');
+const state = document.querySelector('#state');
+const instruction = document.querySelector('#instruction');
+const speech = document.querySelector('#speech');
+const microphone = document.querySelector('#microphone');
+const language = document.querySelector('#language');
+const messages = document.querySelector('#messages');
+const labels = {user:'You', model:'Model', receipt:'Result', error:'Error', system:'System'};
+const robots = {
+  dual_x5: ['Dual ARX-X5', 'Workspace, head, left wrist, right wrist', 'Left wrist'],
+  franka_probe: ['Franka probe', 'Workspace, top, probe, side', 'Probe camera'],
+  dual_franka_inspire: ['Dual Franka with Inspire hands', 'Workspace, top, right index finger, side', 'Right index camera']
+};
+const modelNotice = 'Voice transcripts and the camera grid go directly to {model}.';
+const cameraScreen = document.querySelector('#camera-screen');
+const cameraWait = document.querySelector('#camera-wait');
+const viewButtons = Array.from(document.querySelectorAll('.tabs button'));
+const cameraChip = document.querySelector('#camera-chip');
+const views = document.querySelector('#views');
+const robotName = document.querySelector('#robot-name');
+const goal = document.querySelector('#goal');
+const action = document.querySelector('#action');
+const result = document.querySelector('#result');
+const axes = document.querySelector('#axes');
+const axisValues = Array.from(axes.querySelectorAll('dd'));
+const tracks = document.querySelector('#tracks');
+const tracksScroll = document.querySelector('#tracks-scroll');
+const activityEmpty = document.querySelector('#activity-empty');
+const activityDetail = document.querySelector('#activity-detail');
+const inputTrack = document.querySelector('#input-track');
+const modelTrack = document.querySelector('#model-track');
+const resultTrack = document.querySelector('#result-track');
+const modelName = document.querySelector('#model-name');
+const frameRate = document.querySelector('#frame-rate');
+const modelLatency = document.querySelector('#model-latency');
+const motionRequests = document.querySelector('#motion-requests');
+let robot;
+let view = 'grid';
+function renderViews() {
+  cameraScreen.dataset.view = view;
+  for (const button of viewButtons) button.setAttribute('aria-pressed', String(button.dataset.view === view));
+  display(robotName, robot?.[0] ?? 'Live cameras');
+  const label = view === 'grid' ? robot?.[1] ?? 'Four synchronized views'
+    : view === 'workspace' ? 'Workspace' : robot?.[2] ?? 'Arm close-up';
+  display(views, label);
+  display(cameraChip, label);
+  cameraChip.hidden = view === 'grid';
+  eye.alt = views.textContent;
+}
+for (const button of viewButtons) {
+  button.onclick = () => {
+    view = button.dataset.view;
+    renderViews();
+  };
+}
+function renderLanguage() {
+  localize();
+  renderViews();
+  language.value = locale.value === 'en' ? 'en-US' : 'zh-CN';
+  if (speech.dataset.message === modelNotice) {
+    speech.textContent = t(speech.dataset.message).replace('{model}', speech.dataset.model);
+  }
+}
+locale.onchange = () => {
+  try { localStorage.setItem('rosworld.locale', locale.value); } catch {}
+  renderLanguage();
+};
+renderLanguage();
+let lastId = 0;
+let workerId, clearedAt = 0;
+let rateSample;
+function setStatus(text, mode = 'idle') {
+  if (state.dataset.message !== text) display(state, text);
+  state.dataset.mode = mode;
+}
+const timelineSeconds = 45;
+let selectedGroup;
+function clockSeconds(clock) {
+  const [hours, minutes, seconds] = clock.split(':').map(Number);
+  return hours * 3600 + minutes * 60 + seconds;
+}
+function isInterruption(event) {
+  return event.kind === 'system' && ['Cancelled the remaining actions for the previous task.', 'Stop requested.'].includes(event.text);
+}
+function renderActivity(events) {
+  const followLatest = tracksScroll.scrollWidth - tracksScroll.clientWidth - tracksScroll.scrollLeft < 8;
+  activityEmpty.hidden = events.length > 0;
+  tracks.hidden = events.length === 0;
+  activityDetail.replaceChildren();
+  for (const track of [inputTrack, modelTrack, resultTrack]) track.replaceChildren();
+  if (!events.length) { selectedGroup = undefined; return; }
+
+  const end = clockSeconds(events.at(-1).time);
+  const groups = new Map();
+  for (const event of events) {
+    const age = (end - clockSeconds(event.time) + 86400) % 86400;
+    if (age > timelineSeconds) continue;
+    const track = event.kind === 'model' ? modelTrack
+      : ['receipt', 'error'].includes(event.kind) ? resultTrack : inputTrack;
+    // Cluster nearby events into three-second steps for legible touch targets.
+    const offset = Math.floor(age / 3) * 3;
+    const key = `${track.id}/${offset}`;
+    if (!groups.has(key)) groups.set(key, {track, offset, events: []});
+    groups.get(key).events.push(event);
+  }
+  for (const group of groups.values()) {
+    const last = group.events.at(-1);
+    const marker = document.createElement('button');
+    marker.type = 'button';
+    marker.className = group.events.some(isInterruption) ? 'interruption' : last.kind;
+    marker.style.setProperty('--offset', `${100 * (1 - group.offset / timelineSeconds)}%`);
+    marker.textContent = group.events.length === 1 ? '•' : group.events.length;
+    // The full timestamps and text are available by clicking or pressing Enter.
+    marker.setAttribute('aria-controls', 'activity-detail');
+    marker.setAttribute('aria-label', group.events.map(event => `${event.time} · ${event.text}`).join(' / '));
+    marker.setAttribute('aria-expanded', 'false');
+    marker.onclick = () => {
+      const expanded = marker.getAttribute('aria-expanded') === 'true';
+      selectedGroup = expanded ? undefined : last.id;
+      tracks.querySelector('[aria-expanded="true"]')?.setAttribute('aria-expanded', 'false');
+      marker.setAttribute('aria-expanded', String(!expanded));
+      activityDetail.replaceChildren(...(expanded ? [] : group.events.map(historyRow)));
+    };
+    group.track.append(marker);
+    if (group.events.some(event => event.id === selectedGroup)) {
+      marker.setAttribute('aria-expanded', 'true');
+      activityDetail.replaceChildren(...group.events.map(historyRow));
+    }
+  }
+  if (followLatest) tracksScroll.scrollLeft = tracksScroll.scrollWidth;
+}
+function renderTelemetry(info, events) {
+  modelName.textContent = info.decision_model ?? '—';
+  motionRequests.textContent = info.motion_requests ?? '—';
+  const latency = info.latency_ms?.request;
+  modelLatency.textContent = Number.isFinite(latency) ? `${Math.round(latency)} ms` : '—';
+  const now = performance.now();
+  if (!rateSample) rateSample = {time: now, sequence: info.frame_seq};
+  const interval = (now - rateSample.time) / 1000;
+  if (interval >= 3) {
+    frameRate.textContent = `${((info.frame_seq - rateSample.sequence) / interval).toFixed(1)} Hz`;
+    rateSample = {time: now, sequence: info.frame_seq};
+  }
+  const latest = events.at(-1);
+  const decision = events.findLast(event => event.kind === 'model');
+  const receipt = events.findLast(event => event.kind === 'receipt' || event.kind === 'error');
+  const currentDecision = decision?.rev === latest?.rev ? decision : null;
+  const currentReceipt = receipt?.rev === latest?.rev ? receipt : null;
+  if (goal.dataset.goal !== (info.goal || '')) {
+    goal.dataset.goal = info.goal || '';
+    goal.toggleAttribute('data-active', Boolean(info.goal));
+    display(goal, info.goal || 'No active instruction', Boolean(info.goal));
+  }
+  const actionText = currentDecision?.text ?? 'No action yet';
+  const resultText = currentReceipt?.text ?? 'No result yet';
+  if (action.dataset.action !== actionText) {
+    action.dataset.action = actionText;
+    const probe = /^Move probe: \((-?\d+), (-?\d+), (-?\d+)\) mm$/.exec(actionText);
+    axes.hidden = !probe;
+    if (probe) axisValues.forEach((element, index) => { element.textContent = `${probe[index + 1]} mm`; });
+    display(action, probe ? 'Relative probe move' : actionText);
+  }
+  if (result.dataset.message !== resultText) display(result, resultText);
+  if (info.thinking_during_motion) setStatus('Thinking during motion', 'working');
+  else if (currentDecision && info.status === currentDecision.text) setStatus('Decision ready', 'working');
+  else setStatus(info.status, info.goal ? 'working' : 'ready');
+}
+let stopVoice = () => {};
+const resetButton = document.querySelector('#reset');
+let postingReset = false;
+resetButton.onclick = () => {
+  postingReset = resetButton.disabled = true;
+  stopVoice();
+  sending = sending.then(async () => {
+    try {
+      const response = await fetch('/reset', {method:'POST'});
+      if (!response.ok) throw new Error(await response.text());
+      display(speech, 'Reset requested. Desktop windows stay open.');
+    } catch (error) {
+      display(speech, `Reset failed: ${error.message}`);
+    } finally { postingReset = false; }
+  });
+};
+const clearButton = document.querySelector('#clear');
+function resetHistory(epoch) {
+  clearedAt = epoch;
+  messages.replaceChildren();
+  lastId = 0;
+  const empty = document.createElement('p');
+  empty.id = 'empty';
+  display(empty, 'Context cleared. Send a new instruction.');
+  messages.append(empty);
+  renderActivity([]);
+  delete goal.dataset.goal;
+  delete action.dataset.action;
+  goal.removeAttribute('data-active');
+  axes.hidden = true;
+  display(goal, 'No active instruction');
+  display(action, 'No action yet');
+  display(result, 'No result yet');
+  setStatus('Ready', 'ready');
+  display(speech, 'Session cleared. Restart voice input when ready.');
+}
+clearButton.onclick = () => {
+  clearButton.disabled = true;
+  stopVoice();
+  sending = sending.then(async () => {
+    try {
+      const response = await fetch('/clear', {method:'POST'});
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      resetHistory((await response.json()).cleared_at);
+    } catch (error) {
+      display(speech, `Clear failed: ${error.message}`);
+    } finally { clearButton.disabled = false; }
+  });
+};
+function historyRow(event) {
+  const row = document.createElement('article');
+  row.className = event.kind;
+  const title = document.createElement('small');
+  const role = document.createElement('span');
+  display(role, labels[event.kind]);
+  title.append(role, ` · #${event.rev} · ${event.time}`);
+  const body = document.createElement('span');
+  display(body, event.text, event.kind === 'user');
+  row.append(title, body);
+  return row;
+}
+function showHistory(events) {
+  const previousId = lastId;
+  const atBottom = messages.scrollHeight - messages.clientHeight - messages.scrollTop < 40;
+  if (events.length && events[events.length - 1].id < lastId) {
+    messages.replaceChildren();
+    lastId = 0;
+  }
+  for (const event of events) {
+    if (event.id <= lastId) continue;
+    document.querySelector('#empty')?.remove();
+    messages.append(historyRow(event));
+    while (messages.childElementCount > 150) messages.firstElementChild.remove();
+    lastId = event.id;
+  }
+  if (lastId !== previousId) renderActivity(events);
+  if (atBottom) messages.scrollTop = messages.scrollHeight;
+}
+let imageUrl;
+function streamEye() {
+  const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
+  const socket = new WebSocket(`${protocol}//${location.host}/frames`);
+  socket.onmessage = async event => {
+    const next = URL.createObjectURL(event.data);
+    const ready = eye.cloneNode(false);
+    ready.src = next;
+    try {
+      await ready.decode();
+      if (socket.readyState !== WebSocket.OPEN) {
+        URL.revokeObjectURL(next);
+        return;
+      }
+      ready.alt = eye.alt;
+      eye.replaceWith(ready);
+      eye = ready;
+      cameraScreen.style.setProperty('--grid-ratio', `${ready.naturalWidth} / ${ready.naturalHeight}`);
+      cameraWait.hidden = true;
+      if (imageUrl) URL.revokeObjectURL(imageUrl);
+      imageUrl = next;
+    } catch (_) {
+      URL.revokeObjectURL(next);
+    }
+    if (socket.readyState === WebSocket.OPEN) socket.send('next');
+  };
+  socket.onclose = () => {
+    display(cameraWait, 'Camera feed disconnected');
+    cameraWait.hidden = false;
+    setTimeout(streamEye, 600);
+  };
+}
+streamEye();
+async function watch() {
+  try {
+    const status = await fetch('/state');
+    if (!status.ok) throw new Error(`HTTP ${status.status}`);
+    const info = await status.json();
+    if (workerId && info.worker_id !== workerId) {
+      messages.replaceChildren();
+      lastId = clearedAt = 0;
+      rateSample = undefined;
+      frameRate.textContent = '—';
+      renderActivity([]);
+      display(speech, 'Controller restarted. Restart voice input when ready.');
+    }
+    workerId = info.worker_id;
+    if (info.cleared_at < clearedAt) return;
+    if (info.cleared_at > clearedAt) {
+      if (lastId) stopVoice();
+      resetHistory(info.cleared_at);
+    }
+    resetButton.disabled = postingReset || info.resetting;
+    display(resetButton, resetButton.disabled ? 'Resetting…' : 'Reset devices');
+    showHistory(info.history || []);
+    renderTelemetry(info, info.history || []);
+    if (robot !== robots[info.embodiment]) {
+      robot = robots[info.embodiment];
+      renderViews();
+    }
+  } catch (_) {
+    rateSample = undefined;
+    frameRate.textContent = '—';
+    setStatus('Controller disconnected', 'offline');
+  } finally {
+    setTimeout(watch, 200);
+  }
+}
+let sending = Promise.resolve();
+function send(text) {
+  sending = sending.then(() => submitText(text));
+  return sending;
+}
+async function submitText(text) {
+  try {
+    const result = await fetch('/instruction', {
+      method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({text})
+    });
+    if (!result.ok) throw new Error(await result.text());
+    if (text && instruction.value.trim() === text) instruction.value = "";
+  } catch (error) { display(speech, `Send failed: ${error.message}`); }
+}
+document.querySelector('#controls').onsubmit = event => {
+  event.preventDefault();
+  const text = instruction.value.trim();
+  if (text) send(text);
+};
+document.querySelector('#stop').onclick = () => {
+  stopVoice();
+  send('');
+};
+async function configureVoice() {
+  microphone.disabled = true;
+  const info = await (await fetch("/state")).json();
+  if (info.provider === 'openai') {
+    speech.dataset.model = info.decision_model;
+    speech.dataset.message = modelNotice;
+    renderLanguage();
+    const { setupVoice } = await import("/voice.js");
+    stopVoice = setupVoice(microphone, speech);
+    return;
+  }
+  microphone.disabled = false;
+  language.hidden = false;
+  display(speech, 'Local model · Browser speech recognition');
+  let recognition;
+  let listening = false;
+  stopVoice = () => {
+    listening = false;
+    if (recognition) recognition.abort();
+  };
+  const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!Recognition) microphone.disabled = true;
+  else {
+    recognition = new Recognition();
+    recognition.continuous = true;
+    recognition.interimResults = false;
+    recognition.onstart = () => { listening = true; display(microphone, 'Stop voice'); };
+    recognition.onend = () => { listening = false; display(microphone, 'Start voice'); };
+    recognition.onerror = event => { display(speech, `Speech recognition: ${event.error}`); };
+    recognition.onspeechstart = () => {
+      display(speech, 'Listening…');
+    };
+    recognition.onresult = event => {
+      if (!listening) return;
+      const text = Array.from(event.results).slice(event.resultIndex)
+        .filter(result => result.isFinal).map(result => result[0].transcript).join('');
+      if (!text.trim()) return;
+      display(speech, text, true);
+      send(text);
+    };
+    microphone.onclick = () => {
+      if (listening) recognition.stop();
+      else {
+        recognition.lang = language.value;
+        try { recognition.start(); } catch (error) { display(speech, error.message); }
+      }
+    };
+  }
+}
+configureVoice().catch(() => { display(speech, 'Voice setup failed. Refresh the page to retry.'); });
+watch();
+</script>
+</html>

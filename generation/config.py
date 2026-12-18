@@ -224,6 +224,16 @@ def validate(job: dict, *, require_task=True) -> None:
             if field not in asset:
                 raise ValueError(f"{role} requires {field}")
         _vector(asset["position_m"], 3, f"{role}.position_m")
+        if asset.get("buttons"):
+            _positive(asset["buttons"].get("operating_force_N"), f"{role}.buttons.operating_force_N")
+        device = asset.get("device", {})
+        if "press_m" in device:
+            _positive(device["press_m"], f"{role}.device.press_m")
+            release = device.get("release_m", 0)
+            if type(release) not in (int, float) or not math.isfinite(release) or not 0 <= release < device["press_m"]:
+                raise ValueError(f"{role}.device.release_m must be nonnegative and less than press_m")
+        if role == "mouse" and "dpi" in device:
+            _positive(device["dpi"], "mouse.device.dpi")
     # Existing mouse expert assumes the desk is Z=0.
     if job["assets"]["mouse"]["position_m"][2] != 0:
         raise ValueError("Mouse expert currently requires position_m Z=0")

@@ -5,6 +5,8 @@ This prepared repository does not assign a blanket licence to original ROSWorld 
 | Component | Source / pinned version | Included notice |
 | --- | --- | --- |
 | OSWorld runtime subset, official task setup and evaluators | [xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld), commit `b138d348256078fa634fc3b73567a7337c793e6b` | [Apache 2.0](../OSWorld/LICENSE) |
+| AnyDive interactive integration and controller | AnyDive ROSWorld contribution, commit `06a2ade04913aeba57fd6d351e636b4a3871f1ed`; adapted for this repository | [Apache 2.0](../integrations/anydive/LICENSE-Apache-2.0.txt) |
+| RoboDojo / cuRobo and ARX-X5 assets | Downloaded separately by `integrations/anydive/rosworld/resources.sh`; pinned revisions in that script | Retain upstream licences and asset terms; not bundled by this integration |
 | Franka Panda USD and referenced props/materials | NVIDIA Isaac Sim 4.1 asset distribution; source URLs and byte hashes in [manifest](../assets/provenance/franka_manifest.json) | [Omniverse licence included with the development runtime](../licenses/NVIDIA-Omniverse.txt) |
 | Inspire Hand left/right converted USD | [dexsuite/dex-urdf](https://github.com/dexsuite/dex-urdf), commit `f5e7132f22108164577fea4c25ef99b5cc0e1900` | [Original model provenance notice](../assets/robots/InspireHand/LICENSE.txt) |
 | Keyboard, mouse and rigid probe | Prebuilt ROSWorld prototype assets | Metadata next to each USD/USDZ |

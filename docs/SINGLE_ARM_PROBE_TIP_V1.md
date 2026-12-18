@@ -19,7 +19,7 @@
 及实际动作 schema。该元数据不写入模型提示词。
 
 历史试验保持原始源码和轨迹，续跑时使用其冻结版本。本版本拒绝把旧探针
-checkpoint 当成尖端固定接口继续执行。外层150轮上限和 API max 配置保持原样。
+checkpoint 当成尖端固定接口继续执行。默认预算为 100 轮，可通过参数增加；API 推理强度仍为 max。
 
 离线检查：`python scripts/check_probe_interface.py`。该检查不启动虚拟机、不调用模型。
 

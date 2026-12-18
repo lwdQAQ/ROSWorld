@@ -37,7 +37,7 @@ or supplies a release not explicitly commanded by the model.
 Each response contains 1-8 explicit actions, each movement <= 0.08 m and rotation
 <= 0.35 rad, each timed action 0.05-1.0 s, total duration <= 2.0 s, and summed
 translation path length <= 0.24 m. The whole response is validated before any
-segment executes. done must be last. One completed reply consumes one of 150
+segment executes. done must be last. One completed reply consumes one of the configured
 model steps, including an invalid reply. This is a bounded open-loop motion
 sequence followed by a fresh observation, not a built-in tap or click skill.
 
@@ -53,7 +53,7 @@ measured simulation-time spacing; unintentional input is retained and scored.
 The current Eye camera is on the centreline at [0, -0.55, 0.33] m,
 looking toward the monitor centre [0, 0.16, 0.33] m, with a 12.787305576715296 mm focal length.
 Yaw and pitch are zero. A fixed -2.671295141994048 mm vertical aperture offset and
-7680×5120 (3:2) raster keep screen, keyboard and mouse in the full render without
+3840×2560 (3:2) raster keep screen, keyboard and mouse in the full render without
 tilting or cropping. The screen top and keyboard bottom have approximately 2%
 vertical margins. Camera trials using earlier geometry remain historical diagnostics.
 The four probe/Inspire single/dual profiles use the same compact desk layout:
@@ -73,8 +73,8 @@ initial joint pose is solved offline and stored in the robot profile; reset only
 sets those frozen joints. There is no online park, device alignment or release
 helper. Height/contact diagnostics are retained separately from scored trials.
 
-Use the selected single/dual probe/Inspire profile, fixed Eye/Top geometry, physics at 480 Hz, the ten
-frozen task IDs, a fresh VM per task, and one scored attempt per model/task.
+Use the selected single/dual probe/Inspire profile, fixed Eye/Top geometry, physics at 480 Hz, the selected
+Full-40 or Lite-10 task set, a fresh VM per task, and one scored attempt per model/task.
 Every API request explicitly asks for reasoning effort max. Record the provider's
 effective returned effort when present; do not infer the provider's effort when absent.
 Request parameters, responses, cameras, physical trajectories, device events,
@@ -110,7 +110,7 @@ No client token limit is imposed. Max reasoning effort remains explicit.
 Incomplete provider generations, including `content_filter` responses, retain
 their full API artifacts and retry with 15/30/60-second backoff. Partial output
 is never executed or counted as a completed model reply. Network failures use
-the same unbounded backoff retries and never consume the 150 completed-response
+the same unbounded backoff retries and never consume the configured completed-response
 budget. Physics and the observation remain unchanged while retrying.
 Historical frozen workers that wait in `provider_blocked` can use the external
 `auto_retry_provider.py` controller to issue their existing `control.json` retry
@@ -187,35 +187,39 @@ feedback omit inherited hand fields and wrist control references. Full internal
 robot state remains available in physics logs and checkpoints.
 
 Model-facing text uses seconds and contains no simulation implementation details
-or total decision budget. The external 150-reply hard limit remains unchanged.
+or total decision budget. The external default is 100 completed replies.
 Configuration, progress, checkpoint and result artifacts record the selected
 prompt and action protocol versions. `system_prompt.txt` and `model_interface.json`
 save the exact prompt and schema beside the API traces. A historical probe
 checkpoint must resume with its original frozen interface, not this new parser.
 
-## Model step hard limit (v2.5)
+## Model step budget (v2.5)
 
-The default and maximum permitted budget is 150 completed model replies per task.
-The 150th reply may finish its bounded action sequence; no 151st model step is
+For cost reasons the paper results used 100 completed model replies per task,
+which is also the default. We welcome evaluations with a larger budget; use
+`--max-steps` to set it explicitly (the current implementation accepts 1–500).
+The last permitted reply may finish its bounded action sequence; no further model step is
 requested. Final official scoring still runs. If the task remains unsolved, it
 is a task failure with `task_failure_reason=model_step_limit`, not an infrastructure
-error. A task completed by its 150th reply may still succeed.
+error. A task completed by its final permitted reply may still succeed.
 
 Invalid action replies consume a step; transport failures do not. API attempts
 and completed model steps remain separate counters. Both direct entrypoints,
 batch launch and checkpoint restoration enforce the same hard ceiling.
 Historical frozen runs retain their recorded budget and results; use their
-original frozen code to resume them rather than relabeling them as 150-step runs.
-This includes previous 200-step and 1000-step cohorts; the new ceiling applies
-to newly frozen evaluations.
+original frozen code to resume them rather than relabeling their budgets. The
+bundled dual-Inspire configuration snapshot specifies 150 steps; it is retained
+unchanged as a historical artifact, not proof of the budget used in any paper run.
+Record the actual run manifest and use `--max-steps 100` when reproducing a
+100-step evaluation.
 
 ## Official task success (v2.4)
 
 Official OSWorld task completion determines success. Touching or holding multiple
 physical keys is allowed and does not fail a task. Input-pattern diagnostics are
 retained independently, while unverified delivery or incomplete execution remain
-infrastructure issues. The current hard ceiling is 150 completed model replies
-(v2.5; previously 200). Historical
+infrastructure issues. The current default is 100 completed model replies;
+larger configured budgets up to 500 are supported. Historical
 reports retain their original fields; corrected summaries must label the new
 rule and preserve the original report rather than overwrite evidence.
 

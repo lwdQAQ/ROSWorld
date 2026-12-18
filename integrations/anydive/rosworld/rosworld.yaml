@@ -1,0 +1,92 @@
+execution:
+  embodiment: franka_probe
+  x5_preset: dual.yaml
+  scene_profile: eye_profile.yaml
+  inspire_profile: configs/robots/dual_franka_inspire.yaml
+
+paths:
+  robodojo_root: .runtime/RoboDojo
+  rosworld_root: ../../..
+  runs_dir: ../../../runs/anydive
+
+observation:
+  sample_hz: 2.5
+  render_passes: 3
+  publish_phase: 0.24
+  jitter_ms: 80
+  texture_quality: 95
+  startup_timeout_s: 240
+  capture_views: [eye, top, probe, side]
+  views:
+    eye:
+      max_width_px: 1200
+      jpeg_quality: 90
+    probe:
+      offset_m: [0, -0.012, 0.144]
+      look_offset_m: [0, 0, 0]
+      focal_length_mm: 12
+    side:
+      position_m: [1.03, -0.105, 0.16]
+      look_at_m: [0.14, -0.08, 0.085]
+      focal_length_mm: 26
+
+audit:
+  save_images: false
+
+provider: openai
+openai:
+  decision_model: gpt-6.3-astra-official
+  voice_model: gpt-realtime-2.1
+  transcription_model: gpt-4o-mini-transcribe
+  request_timeout_s: 28
+  reasoning_effort: low
+  max_output_tokens: 1200
+  silence_ms: 700
+  session_timeout_s: 180
+  image_turns: 12
+  early_dispatch_on_json: true
+
+model:
+  base_url_env: ROSWORLD_MODEL_BASE_URL
+  model_id_env: ROSWORLD_MODEL_ID
+  api_key_env: ROSWORLD_MODEL_API_KEY
+  thinking: false
+  temperature: 0.2
+  max_output_tokens: 512
+  request_timeout_s: 90
+
+streaming:
+  dispatch_poll_ms: 15
+  motion_threshold: 0.012
+  interrupt_threshold: 0.18
+  heartbeat_s: 1.5
+  replan_during_motion: true
+  min_replan_interval_s: 0.5
+  fine_distance_cm: 3.0
+  fine_angle_rad: 0.25
+  video_frames_per_turn: 2
+
+interaction:
+  overlap_requests: true
+  max_inflight_requests: 2
+  max_requests: 360
+  max_steps: 300
+  session_timeout_s: 1800
+
+runtime:
+  backend: local
+  desktop: openbox
+  display_mode: 1360x768
+  anti_aliasing: 2
+  cursor_radius_px: 28
+  packages: .runtime/desktop-packages
+  motion_slice_ms: 70
+  gpu_index: 0
+  isaac_cpu_threads: 4
+  capture_timeout_s: 3
+  refresh_vnc_session: true
+
+benchmark:
+  calibration_px: [1920, 1280]
+  panel_corners: [[274,176],[1208,181],[1184,640],[354,707]]
+  desktop_px: [1360,768]

@@ -11,6 +11,7 @@ runs/
 outputs/
 previews/
 external/
+integrations/anydive/rosworld/.runtime
 *.log
 *.lock
 OSWorld/docker_vm_data/

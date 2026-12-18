@@ -256,6 +256,43 @@ def _add_robot(stage, robot_config, robot_path=ROBOT_PATH):
     }
 
 
+def apply_keyboard_buttons(stage, keyboard_config: dict):
+    """Optionally set each key's quasi-static force at its press threshold.
+
+    The force excludes the key's own downward weight. Unspecified settings leave
+    the original asset untouched, including historical benchmark snapshots.
+    """
+    spec = keyboard_config.get("buttons")
+    if not spec:
+        return None
+    metadata = json.loads(Path(keyboard_config.get(
+        "metadata_path", ROOT / "assets/keyboard/keyboard.json"
+    )).read_text())
+    params = metadata["parameters"]
+    press = float(keyboard_config.get("device", {}).get("press_m", 0.002))
+    force = float(spec["operating_force_N"])
+    travel = float(params["travel_m"])
+    if not (math.isfinite(force) and force > 0 and 0 < press < travel):
+        raise ValueError("Invalid keyboard operating force or press threshold")
+    drives = []
+    for key in metadata["keys"]:
+        mass = float(key["mass_kg"])
+        stiffness = (force + mass * 9.81) / press
+        damping = 2 * float(params["damping_ratio"]) * math.sqrt(stiffness * mass)
+        prim = stage.GetPrimAtPath("/World" + key["joint_path"])
+        drive = UsdPhysics.DriveAPI.Get(prim, "linear")
+        if not prim.IsValid() or not drive:
+            raise ValueError("Keyboard key drive missing: " + key["key_id"])
+        limit = drive.GetMaxForceAttr().Get()
+        if limit is not None and stiffness * travel > float(limit):
+            raise ValueError("Keyboard force exceeds drive maxForce at full travel: " + key["key_id"])
+        drives.append((drive, stiffness, damping))
+    for drive, stiffness, damping in drives:
+        drive.GetStiffnessAttr().Set(stiffness)
+        drive.GetDampingAttr().Set(damping)
+    return {"operating_force_N": force, "press_m": press, "key_count": len(drives)}
+
+
 def apply_mouse_buttons(stage, mouse_config: dict):
     """Optional mouse-switch force (``assets.mouse.buttons.operating_force_N``), 2026-11-12.
 
@@ -278,6 +315,8 @@ def apply_mouse_buttons(stage, mouse_config: dict):
     mass = float(params["button_mass_kg"])
     weight = mass * 9.81
     force = float(spec["operating_force_N"])
+    if not (math.isfinite(force) and force > 0 and 0 <= release < press < float(params["button_travel_m"])):
+        raise ValueError("Invalid mouse operating force or switch thresholds")
     stiffness = (force + weight) / press
     damping = 2 * float(params["damping_ratio"]) * math.sqrt(stiffness * mass)
     applied = {}
@@ -324,6 +363,7 @@ def build_robot_scene(path: Path, config=None) -> dict:
     )
     stage = Usd.Stage.Open(str(path))
     monitor_config = build_monitor(stage, assets.get("monitor"))
+    keyboard_buttons = apply_keyboard_buttons(stage, keyboard_config)
     mouse_buttons = apply_mouse_buttons(stage, mouse_config)
     keyboard_position = keyboard_config.get("position_m", [0, 0, 0])
     UsdGeom.Xformable(stage.GetPrimAtPath("/World/Keyboard")).AddTranslateOp().Set(
@@ -442,6 +482,7 @@ def build_robot_scene(path: Path, config=None) -> dict:
         **primary,
         "robots": robots,
         "monitor": monitor_config,
+        "keyboard_buttons": keyboard_buttons,
         "mouse_buttons": mouse_buttons,
         "eye_camera": {
             "path": "/World/EyeCamera",
